@@ -1,0 +1,142 @@
+[
+  {
+    "compound_name": "Glycerine",
+    "area_percent": 12.9203,
+    "selectivity_score": 0.380009,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Pyrazolin-5-one, 1,3,4, trimethyl-",
+    "area_percent": 2.0233,
+    "selectivity_score": 0.059509,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Phenylethyl alcohol",
+    "area_percent": 0.3031,
+    "selectivity_score": 0.016268,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Tetrahydro-4H-pyran-4-ol",
+    "area_percent": 0.2003,
+    "selectivity_score": 0.005891,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3,4-Furandiol, tetrahydro-trans-",
+    "area_percent": 1.8519,
+    "selectivity_score": 0.054468,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "4H-pyran-4-one, 2,3-Dihydro-3,5-",
+    "area_percent": 2.1537,
+    "selectivity_score": 0.063344,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Furancarboxaldehyde, 5-(Hydroxymethyl)-",
+    "area_percent": 1.8509,
+    "selectivity_score": 0.054438,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1,2,3-Propanetriol, monoacetate",
+    "area_percent": 0.9937,
+    "selectivity_score": 0.014815,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Phenol, 3-methyl-5-(1-methylethyl)-ethyl carbamate",
+    "area_percent": 0.2678,
+    "selectivity_score": 0.007876,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Sucrose",
+    "area_percent": 9.1228,
+    "selectivity_score": 0.2992,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1H-Pyrrole, 2,5-Dihydro-1-nitroso-",
+    "area_percent": 0.5008,
+    "selectivity_score": 0.014729,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3-Deoxy-d-mannoic-lactone",
+    "area_percent": 1.6182,
+    "selectivity_score": 0.047594,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Phenol-2,4,5-trimethyl-",
+    "area_percent": 0.9368,
+    "selectivity_score": 0.027553,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Benzidine, N-Vanilylidene-",
+    "area_percent": 5.1915,
+    "selectivity_score": 0.152691,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "[1,1’-Bicyclopentyl]-2-one",
+    "area_percent": 3.6974,
+    "selectivity_score": 0.108747,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Hexadecanoic acid ethyl ester",
+    "area_percent": 24.2788,
+    "selectivity_score": 0.692612,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "2-n-Hexylcyclopentanone",
+    "area_percent": 0.0884,
+    "selectivity_score": 0.0026,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Octadecanoic acid ethyl ester",
+    "area_percent": 1.4221,
+    "selectivity_score": 0.041826,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "9,12-Octadecadienoinc acid-ethyl ester",
+    "area_percent": 23.5742,
+    "selectivity_score": 0.693359,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "4H-1,2,4-Triazol-3-amine-4-Propyl-",
+    "area_percent": 7.0041,
+    "selectivity_score": 0.206003,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

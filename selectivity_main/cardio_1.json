@@ -1,0 +1,240 @@
+[
+  {
+    "compound_name": "Ethanol b",
+    "area_percent": 0.1,
+    "selectivity_score": 0.002941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Allyl alcohol b",
+    "area_percent": 3.07,
+    "selectivity_score": 0.090294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Trichloromethane b",
+    "area_percent": 0.12,
+    "selectivity_score": 0.003529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Hexanal",
+    "area_percent": 0.01,
+    "selectivity_score": 1.107941,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Diallyl sulfide",
+    "area_percent": 0.09,
+    "selectivity_score": 0.002647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methyl allyl disulfide",
+    "area_percent": 0.22,
+    "selectivity_score": 0.006471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Dimethyl trisulfide",
+    "area_percent": 0.04,
+    "selectivity_score": 0.001176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Thiophenecarboxaldehyde",
+    "area_percent": 0.07,
+    "selectivity_score": 0.002059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Diallyl disulfide",
+    "area_percent": 6.18,
+    "selectivity_score": 0.181765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Allyl methyl trisulfide",
+    "area_percent": 2.08,
+    "selectivity_score": 0.061176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2,3-Dihydro-3,5-dihydroxy-6-methyl-4H-pyran-4-one",
+    "area_percent": 0.78,
+    "selectivity_score": 0.022941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3-Vinyl-1,2-dithiacyclohex-5-ene",
+    "area_percent": 0.07,
+    "selectivity_score": 0.002059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3-Vinyl-1,2-dithiacyclohex-4-ene",
+    "area_percent": 0.24,
+    "selectivity_score": 0.007059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Diallyl trisulfide (allitridin)",
+    "area_percent": 22.0,
+    "selectivity_score": 0.647059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Propenyl propyl trisulfide",
+    "area_percent": 0.16,
+    "selectivity_score": 0.004706,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Eugenol",
+    "area_percent": 0.54,
+    "selectivity_score": 0.018824,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methyl 1-propenyl tetrasulfide",
+    "area_percent": 0.93,
+    "selectivity_score": 0.027353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Allyl 1-methylthio propyl disulfide",
+    "area_percent": 0.85,
+    "selectivity_score": 0.025,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Diallyl tetrasulfide",
+    "area_percent": 6.8,
+    "selectivity_score": 0.2,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Tridecyl methyl ketone",
+    "area_percent": 0.15,
+    "selectivity_score": 0.004412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2,4-dimethyl-5,6-dithia-2,7-nonadienal",
+    "area_percent": 3.1,
+    "selectivity_score": 0.091176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Myristic acid",
+    "area_percent": 0.11,
+    "selectivity_score": 0.070588,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methyl-9-12-heptadecadienoate b",
+    "area_percent": 2.7,
+    "selectivity_score": 0.079412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Phthalate diisobutyl",
+    "area_percent": 0.18,
+    "selectivity_score": 0.005294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methyl palmitate",
+    "area_percent": 1.26,
+    "selectivity_score": -0.315294,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Phthalate dibutyl",
+    "area_percent": 0.39,
+    "selectivity_score": 0.011471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Ethyl palmitoleate",
+    "area_percent": 0.7,
+    "selectivity_score": 0.020588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Ethyl palmitate",
+    "area_percent": 9.68,
+    "selectivity_score": -0.285882,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Propyl palmitate",
+    "area_percent": 0.31,
+    "selectivity_score": 0.009118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methyl linoleate",
+    "area_percent": 2.62,
+    "selectivity_score": 0.077059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methyl elaidate",
+    "area_percent": 0.56,
+    "selectivity_score": -0.005882,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Ethyl linoleate",
+    "area_percent": 17.8,
+    "selectivity_score": 0.338235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Ethyl oleate",
+    "area_percent": 4.93,
+    "selectivity_score": 0.097941,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Ethyl stearate",
+    "area_percent": 0.16,
+    "selectivity_score": -0.351176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  }
+]

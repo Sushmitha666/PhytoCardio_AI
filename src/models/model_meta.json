@@ -1,0 +1,46 @@
+{
+  "features": [
+    "sel_cpi_norm",
+    "sel_area_pct",
+    "pct_selective"
+  ],
+  "n_neighbors": 3,
+  "n_train": 23,
+  "loocv_acc": 1.0,
+  "plant_order": [
+    "cardio_1",
+    "cardio_10",
+    "cardio_11",
+    "cardio_2",
+    "cardio_3",
+    "cardio_4",
+    "cardio_5",
+    "cardio_6",
+    "cardio_7",
+    "cardio_8",
+    "cardio_9",
+    "noncardio_1",
+    "noncardio_10",
+    "noncardio_11",
+    "noncardio_12",
+    "noncardio_2",
+    "noncardio_3",
+    "noncardio_4",
+    "noncardio_5",
+    "noncardio_6",
+    "noncardio_7",
+    "noncardio_8",
+    "noncardio_9"
+  ],
+  "scaler_mean": [
+    2.9557826086956522,
+    37.47513913043478,
+    0.47593478260869565
+  ],
+  "scaler_std": [
+    3.4310390779587676,
+    33.37844989000798,
+    0.4516980875191205
+  ],
+  "approach": "Selectivity-based CPI \u2014 GC-MS only, no paper needed"
+}

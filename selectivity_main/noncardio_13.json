@@ -1,0 +1,310 @@
+[
+  {
+    "compound_name": "Camphene",
+    "area_percent": 0.03,
+    "selectivity_score": 0.000882,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Benzaldehyde",
+    "area_percent": 0.14,
+    "selectivity_score": -0.004118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "alpha-Phellandrin",
+    "area_percent": 0.22,
+    "selectivity_score": -0.020294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "alpha-Terpinene",
+    "area_percent": 0.07,
+    "selectivity_score": -0.004118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "p-Cymene",
+    "area_percent": 0.1,
+    "selectivity_score": 0.772059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "1,8-Cineol",
+    "area_percent": 16.63,
+    "selectivity_score": -0.557647,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "gamma-Terpinene",
+    "area_percent": 0.01,
+    "selectivity_score": -0.000294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Linalool",
+    "area_percent": 4.16,
+    "selectivity_score": -0.137059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Phenylethylalcohol",
+    "area_percent": 0.17,
+    "selectivity_score": -0.005,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "4-Isopropyl-1-methyl-2-cyclohexen-1-ol",
+    "area_percent": 0.28,
+    "selectivity_score": -0.044412,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Camphor",
+    "area_percent": 14.1,
+    "selectivity_score": -0.519118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Camphenehydrate",
+    "area_percent": 0.71,
+    "selectivity_score": -0.027647,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Pinocarvon",
+    "area_percent": 0.1,
+    "selectivity_score": -0.004118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Borneol",
+    "area_percent": 6.41,
+    "selectivity_score": -0.227353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Terpinene-4-ol",
+    "area_percent": 3.85,
+    "selectivity_score": -0.295,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Cryptone",
+    "area_percent": 4.68,
+    "selectivity_score": -0.188235,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "alpha-Terpineol",
+    "area_percent": 4.25,
+    "selectivity_score": -0.441765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Sabinylacetate",
+    "area_percent": 0.36,
+    "selectivity_score": -0.015,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "trans-p-Menth-1-en-3-ol",
+    "area_percent": 0.18,
+    "selectivity_score": -0.015588,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "trans-p-Mentha-6,8-dien-2-ol",
+    "area_percent": 0.12,
+    "selectivity_score": -0.003529,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Benzylacetone",
+    "area_percent": 0.92,
+    "selectivity_score": -0.027059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cuminaldehyde",
+    "area_percent": 0.21,
+    "selectivity_score": -0.006176,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "p-Menth-1-en-3-one",
+    "area_percent": 0.37,
+    "selectivity_score": -0.013529,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "2-Isopropyl-4-methylhex-2-enal",
+    "area_percent": 0.28,
+    "selectivity_score": -0.016176,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Phellandral",
+    "area_percent": 0.36,
+    "selectivity_score": -0.014118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Thymol",
+    "area_percent": 0.1,
+    "selectivity_score": 0.852059,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Cuminalcohol",
+    "area_percent": 0.5,
+    "selectivity_score": -0.014706,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Isothymol",
+    "area_percent": 0.94,
+    "selectivity_score": -0.027647,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "trans-Methylcinnamate",
+    "area_percent": 0.31,
+    "selectivity_score": -0.009118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Benzalacetone",
+    "area_percent": 0.04,
+    "selectivity_score": -0.001176,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Methylcinnamate",
+    "area_percent": 12.81,
+    "selectivity_score": -0.376765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "4-Isopentyl-1,3-cyclopentanedione",
+    "area_percent": 0.1,
+    "selectivity_score": -0.002941,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "beta-Caryophyllene",
+    "area_percent": 0.09,
+    "selectivity_score": -0.027941,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "alpha-Caryophyllene",
+    "area_percent": 0.34,
+    "selectivity_score": -0.087353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Calarene",
+    "area_percent": 0.06,
+    "selectivity_score": -0.050882,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "delta-Cadinene",
+    "area_percent": 0.06,
+    "selectivity_score": -0.187647,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Epizonarene",
+    "area_percent": 0.01,
+    "selectivity_score": -0.069118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Elemol",
+    "area_percent": 0.36,
+    "selectivity_score": -0.172353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Caryophylleneoxide",
+    "area_percent": 0.17,
+    "selectivity_score": -0.005,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "gamma-Eudesmol",
+    "area_percent": 1.03,
+    "selectivity_score": -0.063529,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "alpha-Eudesmol",
+    "area_percent": 0.95,
+    "selectivity_score": -0.027941,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "DDK",
+    "area_percent": 3.84,
+    "selectivity_score": -0.125294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Heneicosane",
+    "area_percent": 0.4,
+    "selectivity_score": -0.135588,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 5
+  },
+  {
+    "compound_name": "DK",
+    "area_percent": 0.07,
+    "selectivity_score": -0.002059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  }
+]

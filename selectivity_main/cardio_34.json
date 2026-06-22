@@ -1,0 +1,51 @@
+[
+  {
+    "compound_name": "1-Heptanol,4-methyl",
+    "area_percent": 2.16,
+    "selectivity_score": 0.063529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Dihexylsulfide",
+    "area_percent": 4.13,
+    "selectivity_score": 0.121471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Phenol,2,4-bis(1,1-dimethyl)",
+    "area_percent": 7.56,
+    "selectivity_score": 0.222353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Piperidine",
+    "area_percent": 10.94,
+    "selectivity_score": 0.321765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Imidazole-4,5-d2",
+    "area_percent": 11.75,
+    "selectivity_score": 0.345588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "7-Hexadecene",
+    "area_percent": 15.64,
+    "selectivity_score": 0.46,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-Heptadecanol",
+    "area_percent": 5.13,
+    "selectivity_score": 0.150882,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

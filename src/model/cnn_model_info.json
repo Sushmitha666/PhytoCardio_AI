@@ -1,0 +1,54 @@
+{
+  "model": "1D CNN (PhytoCNN)",
+  "framework": "PyTorch 2.10.0+cpu",
+  "device_trained": "cpu",
+  "n_samples": 68,
+  "n_cardio": 34,
+  "n_noncardio": 34,
+  "features": [
+    "sel_cpi_norm",
+    "sel_area_pct",
+    "pct_selective"
+  ],
+  "architecture": {
+    "conv1": "Conv1d(1\u219232, k=2) + BN + ReLU + Dropout(0.3)",
+    "conv2": "Conv1d(32\u219264, k=2) + BN + ReLU + Dropout(0.3)",
+    "fc1": "Linear(\u2192128) + ReLU + Dropout(0.4)",
+    "fc2": "Linear(128\u219264) + ReLU + Dropout(0.3)",
+    "out": "Linear(64\u21922)",
+    "params": 53922
+  },
+  "training": {
+    "epochs": 200,
+    "lr": 0.001,
+    "batch_size": 16,
+    "early_stop_patience": 30,
+    "optimizer": "Adam + weight_decay=1e-4",
+    "scheduler": "ReduceLROnPlateau(patience=10, factor=0.5)"
+  },
+  "cv_results": {
+    "n_folds": 5,
+    "cnn_cv_acc_mean": 1.0,
+    "cnn_cv_acc_std": 0.0,
+    "cnn_cv_auc_mean": 1.0,
+    "knn_cv_acc_mean": 1.0,
+    "winner": "CNN"
+  },
+  "heldout_results": {
+    "accuracy": 1.0,
+    "confusion_matrix": [
+      [
+        6,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ]
+  },
+  "output_files": {
+    "model": "C:\\Users\\sushm\\OneDrive\\Desktop\\cpi_project\\data\\model\\cnn_model.pt",
+    "scaler": "C:\\Users\\sushm\\OneDrive\\Desktop\\cpi_project\\data\\model\\cnn_scaler.pkl"
+  }
+}

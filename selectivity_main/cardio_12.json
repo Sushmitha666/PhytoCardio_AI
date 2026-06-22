@@ -1,0 +1,58 @@
+[
+  {
+    "compound_name": "Dodecamethyl, cyclohexasiloxane",
+    "area_percent": 7.49,
+    "selectivity_score": 0.440588,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Acetic acid",
+    "area_percent": 4.05,
+    "selectivity_score": 0.239412,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Cyclopentasiloxane, decamethyl",
+    "area_percent": 3.31,
+    "selectivity_score": 0.234118,
+    "cardio_plant_count": 4,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Glycerin",
+    "area_percent": 2.74,
+    "selectivity_score": 0.320465,
+    "cardio_plant_count": 4,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Hexanoic acid",
+    "area_percent": 2.19,
+    "selectivity_score": 0.128824,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Hexenoic acid",
+    "area_percent": 2.05,
+    "selectivity_score": 0.120588,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Nonane, 3-methylene",
+    "area_percent": 1.87,
+    "selectivity_score": 0.11,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2,3-Butanediol",
+    "area_percent": 0.99,
+    "selectivity_score": 0.060588,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  }
+]

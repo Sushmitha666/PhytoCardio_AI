@@ -1,0 +1,17 @@
+pdfplumber
+pandas
+numpy
+scikit-learn
+chromadb
+sentence-transformers
+flask
+flask-cors
+ollama
+tqdm
+python-dotenv
+joblib
+pip install fastapi uvicorn pydantic requests numpy pandas
+pip install chromadb sentence-transformers scikit-learn
+pip install rdkit pdfplumber
+pip install torch --index-url https://download.pytorch.org/whl/cpu
+pip install rdkit

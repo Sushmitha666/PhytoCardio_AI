@@ -1,0 +1,65 @@
+[
+  {
+    "compound_name": "Nitric acid, nonyl ester",
+    "area_percent": 2.47,
+    "selectivity_score": -0.072647,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Benzeneethanamine a-methyl",
+    "area_percent": 10.16,
+    "selectivity_score": -0.298824,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Benzeneethanol,alpha,beta dimethyl",
+    "area_percent": 39.38,
+    "selectivity_score": -1.158235,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Carbazic acid, 3-(1-propylbutylidene),ethyl ester",
+    "area_percent": 18.45,
+    "selectivity_score": -0.542647,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "2-aminononadecane",
+    "area_percent": 6.03,
+    "selectivity_score": -0.177353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "2- heptanamine-5-methyl",
+    "area_percent": 4.93,
+    "selectivity_score": -0.145,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cyclopropyl carbinol",
+    "area_percent": 2.8,
+    "selectivity_score": -0.082353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cyclobutanol",
+    "area_percent": 3.31,
+    "selectivity_score": -0.097353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "1, 2-benzenedicarboxylic acid, diisooctyl ester",
+    "area_percent": 12.46,
+    "selectivity_score": -0.366471,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  }
+]

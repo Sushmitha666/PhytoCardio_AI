@@ -1,0 +1,212 @@
+[
+  {
+    "compound_name": "Benzaldehyde, 4-methoxy-3 phenoxym",
+    "area_percent": 0.47,
+    "selectivity_score": -0.013824,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Benzyl alcohol, benzyldimethylsily",
+    "area_percent": 0.45,
+    "selectivity_score": -0.013235,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "1-Tributylsilyloxytridec-2-yne",
+    "area_percent": 1.18,
+    "selectivity_score": -0.034706,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Ethanol, 2-(2-ethoxyethoxy)-",
+    "area_percent": 0.92,
+    "selectivity_score": -0.082647,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "2-Propanol, 1,1'-oxybis-",
+    "area_percent": 1.08,
+    "selectivity_score": -0.087353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "2-Butanol, 3,3'-oxybis",
+    "area_percent": 2.12,
+    "selectivity_score": -0.062353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cyclohexasiloxane, dodecamethyl-",
+    "area_percent": 1.02,
+    "selectivity_score": -0.03,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Undecanoic acid, methyl ester",
+    "area_percent": 0.56,
+    "selectivity_score": -0.016471,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cyclohexasiloxane, dodecamethyl-",
+    "area_percent": 0.46,
+    "selectivity_score": -0.03,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Anethole",
+    "area_percent": 1.48,
+    "selectivity_score": 0.481176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cycloheptasiloxane, tetradecamethy",
+    "area_percent": 1.25,
+    "selectivity_score": -0.036765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cycloheptasiloxane, tetradecamethy",
+    "area_percent": 3.45,
+    "selectivity_score": -0.036765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cycloheptasiloxane, tetradecamethy",
+    "area_percent": 2.7,
+    "selectivity_score": -0.036765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Dodecanoic acid, methyl ester",
+    "area_percent": 0.77,
+    "selectivity_score": -0.022647,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cyclooctasiloxane, hexadecamethyl-",
+    "area_percent": 3.25,
+    "selectivity_score": -0.095588,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Methyl tetradecanoate",
+    "area_percent": 1.96,
+    "selectivity_score": -0.028441,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Cyclononasiloxane, octadecamethyl-",
+    "area_percent": 1.28,
+    "selectivity_score": -0.037647,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Methyl hexadec-9-enoate",
+    "area_percent": 0.41,
+    "selectivity_score": -0.012059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Hexadecanoic acid, methyl ester",
+    "area_percent": 28.93,
+    "selectivity_score": 0.01635,
+    "cardio_plant_count": 7,
+    "noncardio_plant_count": 9
+  },
+  {
+    "compound_name": "9,12-Octadecadienoic acid (Z,Z)-,",
+    "area_percent": 10.52,
+    "selectivity_score": -0.309412,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "9-Octadecenoic acid, methyl ester,",
+    "area_percent": 27.6,
+    "selectivity_score": -0.811765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Heptadecanoic acid, 16-methyl-,",
+    "area_percent": 4.19,
+    "selectivity_score": -0.159706,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "9-Octadecenoic acid, (E)-",
+    "area_percent": 0.77,
+    "selectivity_score": 0.353529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "8,11-Octadecadienoic acid, methyl",
+    "area_percent": 0.57,
+    "selectivity_score": -0.016765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Methyl 18-methylnonadecanoate",
+    "area_percent": 0.41,
+    "selectivity_score": -0.012059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cyclononasiloxane, octadecamethyl-",
+    "area_percent": 0.45,
+    "selectivity_score": -0.037647,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Hexasiloxane, tetradecamethyl-",
+    "area_percent": 0.59,
+    "selectivity_score": -0.017353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cyclononasiloxane, octadecamethyl",
+    "area_percent": 0.36,
+    "selectivity_score": 0.029706,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cyclononasiloxane, octadecamethyl",
+    "area_percent": 0.45,
+    "selectivity_score": 0.029706,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": ".alpha.1-Sitosterol",
+    "area_percent": 0.37,
+    "selectivity_score": -0.010882,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  }
+]

@@ -1,0 +1,331 @@
+[
+  {
+    "compound_name": "Thymol",
+    "area_percent": 5.55,
+    "selectivity_score": 0.852059,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "α-Cubebene",
+    "area_percent": 1.0,
+    "selectivity_score": -0.314706,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Cis-Pinane",
+    "area_percent": 1.94,
+    "selectivity_score": -0.057059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "β-Bourbonene",
+    "area_percent": 1.25,
+    "selectivity_score": -0.060294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "β-Elemene",
+    "area_percent": 1.25,
+    "selectivity_score": -0.036765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "β-Elemene",
+    "area_percent": 5.03,
+    "selectivity_score": -0.036765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Caryophyllene",
+    "area_percent": 7.4,
+    "selectivity_score": -0.123529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Humulene",
+    "area_percent": 4.02,
+    "selectivity_score": -0.118235,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "α-Curcumene",
+    "area_percent": 1.19,
+    "selectivity_score": -0.035,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "α-Selinene",
+    "area_percent": 11.28,
+    "selectivity_score": -0.331765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "β-sesquihellandrene",
+    "area_percent": 3.81,
+    "selectivity_score": -0.112059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Nerolidol",
+    "area_percent": 3.47,
+    "selectivity_score": -0.102059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Caryophyllene Oxide",
+    "area_percent": 2.64,
+    "selectivity_score": -0.065,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Myristaldehyde",
+    "area_percent": 3.72,
+    "selectivity_score": -0.109412,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Tetradecanal",
+    "area_percent": 3.76,
+    "selectivity_score": -0.143824,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Phytane",
+    "area_percent": 1.4,
+    "selectivity_score": -0.041176,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Hexahydrofarnesyl acetone",
+    "area_percent": 6.52,
+    "selectivity_score": -0.191765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Tricosane",
+    "area_percent": 3.07,
+    "selectivity_score": -0.111471,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Farnesyl acetone",
+    "area_percent": 1.23,
+    "selectivity_score": -0.036176,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Heneicosane",
+    "area_percent": 1.02,
+    "selectivity_score": -0.135588,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 5
+  },
+  {
+    "compound_name": "Phytol",
+    "area_percent": 17.48,
+    "selectivity_score": -0.654241,
+    "cardio_plant_count": 6,
+    "noncardio_plant_count": 9
+  },
+  {
+    "compound_name": "Linolenic acid",
+    "area_percent": 1.01,
+    "selectivity_score": -0.09,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Pentacosane",
+    "area_percent": 1.89,
+    "selectivity_score": -0.055588,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "(Z)-9- tricosene",
+    "area_percent": 1.44,
+    "selectivity_score": -0.042353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Tetracosane",
+    "area_percent": 4.12,
+    "selectivity_score": -0.199118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 5
+  },
+  {
+    "compound_name": "Nonacosane",
+    "area_percent": 4.74,
+    "selectivity_score": -0.326765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Supraene",
+    "area_percent": 0.37,
+    "selectivity_score": -0.010882,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "3-methyl phenol",
+    "area_percent": 24.2,
+    "selectivity_score": -0.711765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Caryophyllene",
+    "area_percent": 1.5,
+    "selectivity_score": -0.123529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Trans-α-Bergamotene",
+    "area_percent": 0.45,
+    "selectivity_score": -0.013235,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Humulene",
+    "area_percent": 0.45,
+    "selectivity_score": -0.118235,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Trans-β-ionone",
+    "area_percent": 0.6,
+    "selectivity_score": -0.017647,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "α-Farnesene",
+    "area_percent": 1.13,
+    "selectivity_score": -0.033235,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Linoleic acid",
+    "area_percent": 0.92,
+    "selectivity_score": -0.027059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "2-(3-methyl phenoxy)- ethanol",
+    "area_percent": 0.27,
+    "selectivity_score": -0.007941,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Squalene",
+    "area_percent": 12.34,
+    "selectivity_score": -0.192456,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 5
+  },
+  {
+    "compound_name": "Octadecamethyl, cyclononasiloxane",
+    "area_percent": 9.0,
+    "selectivity_score": -0.264706,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "(E,E,E)-3,7,11,15- tetramethyl hexadeca1,3,6,10-14-pentaene",
+    "area_percent": 1.23,
+    "selectivity_score": -0.036176,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Eicosane",
+    "area_percent": 0.85,
+    "selectivity_score": -0.035588,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Phytol",
+    "area_percent": 4.08,
+    "selectivity_score": -0.654241,
+    "cardio_plant_count": 6,
+    "noncardio_plant_count": 9
+  },
+  {
+    "compound_name": "2-(octadecyoxy)-ethanol",
+    "area_percent": 1.17,
+    "selectivity_score": -0.034412,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "3-pentadecyl-phenol",
+    "area_percent": 11.51,
+    "selectivity_score": -0.338529,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "13-undecyl-pentacosane",
+    "area_percent": 2.17,
+    "selectivity_score": -0.063824,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "hexahydro-5-methyl-4-methylene 1(2H) pentalenone",
+    "area_percent": 0.48,
+    "selectivity_score": -0.014118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Nonacosane",
+    "area_percent": 4.13,
+    "selectivity_score": -0.326765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "δ-Tocopherol",
+    "area_percent": 11.33,
+    "selectivity_score": -0.333235,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "γ-Tocopherol",
+    "area_percent": 3.08,
+    "selectivity_score": 0.004888,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 1
+  }
+]

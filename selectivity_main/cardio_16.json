@@ -1,0 +1,135 @@
+[
+  {
+    "compound_name": "Caryophyllene",
+    "area_percent": 5.22,
+    "selectivity_score": -0.123529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Beta-phellandrene",
+    "area_percent": 11.74,
+    "selectivity_score": 0.345294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Eucalyptol",
+    "area_percent": 3.29,
+    "selectivity_score": 0.213235,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Butein",
+    "area_percent": 1.38,
+    "selectivity_score": 0.040588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Epigallocatechin-3-gallate",
+    "area_percent": 0.88,
+    "selectivity_score": 0.025882,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Beta-sitosterol",
+    "area_percent": 0.27,
+    "selectivity_score": 0.012941,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Stigmasterol",
+    "area_percent": 0.32,
+    "selectivity_score": -0.278947,
+    "cardio_plant_count": 4,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "Campesterol",
+    "area_percent": 0.22,
+    "selectivity_score": -0.017759,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Alpha-Amyrin",
+    "area_percent": 0.3,
+    "selectivity_score": 0.008824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Quercetin",
+    "area_percent": 41.4,
+    "selectivity_score": 1.217647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Kaempferol",
+    "area_percent": 16.48,
+    "selectivity_score": 0.484706,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Vitexin",
+    "area_percent": 14.41,
+    "selectivity_score": 0.423824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Casticin",
+    "area_percent": 0.46,
+    "selectivity_score": 0.013529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Luteolin",
+    "area_percent": 2.19,
+    "selectivity_score": 0.064412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Apigenin",
+    "area_percent": 0.25,
+    "selectivity_score": 0.007353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Quercitrin",
+    "area_percent": 0.25,
+    "selectivity_score": 0.007353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Isorhamnetin",
+    "area_percent": 0.43,
+    "selectivity_score": 0.012647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Artemetin",
+    "area_percent": 0.25,
+    "selectivity_score": 0.007353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Bicyclogermacrene",
+    "area_percent": 0.27,
+    "selectivity_score": 0.007941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

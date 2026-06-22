@@ -1,0 +1,114 @@
+[
+  {
+    "compound_name": "4-(3-Hydroxybutyl)Phenol",
+    "area_percent": 2.16,
+    "selectivity_score": -0.063529,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "2-Methyl-5-(1,2,2-Trimethylcyclopentyl)Phenol",
+    "area_percent": 2.01,
+    "selectivity_score": -0.059118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "1,1-Dimethyldecahydronaphthalene",
+    "area_percent": 0.89,
+    "selectivity_score": -0.026176,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Hexadecanoicacid(Palmiticacid)",
+    "area_percent": 3.98,
+    "selectivity_score": -0.117059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Hexadecanoicacid,Ethylester",
+    "area_percent": 1.67,
+    "selectivity_score": -0.049118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "9,12-Octadecadienoicacid(Z,Z)",
+    "area_percent": 2.08,
+    "selectivity_score": -0.061176,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "9-Octadecenoicacid,1,2,3-propanetriylester",
+    "area_percent": 2.91,
+    "selectivity_score": -0.085588,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Octadecanoicacid(Stearicacid)",
+    "area_percent": 1.29,
+    "selectivity_score": -0.037941,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Ethyl(9Z,12Z)-9,12octadecadienoate",
+    "area_percent": 1.59,
+    "selectivity_score": -0.046765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Ethyloleate",
+    "area_percent": 1.56,
+    "selectivity_score": -0.045882,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Methyl17-methyl-octadecanoate",
+    "area_percent": 0.69,
+    "selectivity_score": -0.020294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "2,6,10,14,18,22-Tetracosahexaen(Squalene-triterpene)",
+    "area_percent": 3.36,
+    "selectivity_score": -0.098824,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Methyl(2E)-3-phenyl-2-propeonate",
+    "area_percent": 0.78,
+    "selectivity_score": -0.022941,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cholesterol",
+    "area_percent": 10.38,
+    "selectivity_score": -0.334706,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Cholest-5-en-3-ol(3.beta.)-",
+    "area_percent": 11.62,
+    "selectivity_score": -0.341765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Piperine",
+    "area_percent": 1.14,
+    "selectivity_score": 0.077059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 2
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "compound_name": "Dodecanoic acid methyl ester",
+    "area_percent": 0.23,
+    "selectivity_score": -0.057059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Tetradecanoic acid methyl ester",
+    "area_percent": 1.48,
+    "selectivity_score": -0.176471,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "6-phenyldodecane",
+    "area_percent": 0.47,
+    "selectivity_score": -0.013824,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "6,10,14-trimethyl-2-pentadecanone",
+    "area_percent": 0.59,
+    "selectivity_score": -0.035882,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Hexadecanoic acid methyl ester",
+    "area_percent": 11.12,
+    "selectivity_score": -1.508529,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "9,12-Octadecadienoic methyl ester",
+    "area_percent": 1.55,
+    "selectivity_score": -0.678824,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "9-Octadecenoic acid methyl ester",
+    "area_percent": 8.32,
+    "selectivity_score": -2.313235,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "Octadecanoic acid methyl ester",
+    "area_percent": 1.8,
+    "selectivity_score": -0.180294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Eicosanoic acid methyl ester",
+    "area_percent": 6.54,
+    "selectivity_score": -0.334118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "Heneicosanoic acid methyl ester",
+    "area_percent": 1.07,
+    "selectivity_score": -0.031471,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Docosanoic acid methyl ester",
+    "area_percent": 13.8,
+    "selectivity_score": -0.680588,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Tricosanoic acid methyl ester",
+    "area_percent": 1.9,
+    "selectivity_score": -0.055882,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Heptacosane",
+    "area_percent": 3.57,
+    "selectivity_score": -0.110294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Tetracosanoic acid methyl ester",
+    "area_percent": 8.33,
+    "selectivity_score": -0.526176,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Nonacosane",
+    "area_percent": 6.37,
+    "selectivity_score": -0.326765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Hexacosanoic acid methyl ester",
+    "area_percent": 5.06,
+    "selectivity_score": -0.205294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Octacosanoic acid methyl ester",
+    "area_percent": 7.61,
+    "selectivity_score": -0.337059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "β-Sitosterol",
+    "area_percent": 1.13,
+    "selectivity_score": -0.019118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Fatty acid esters",
+    "area_percent": 68.81,
+    "selectivity_score": -7.245294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "Hydrocarbons",
+    "area_percent": 10.41,
+    "selectivity_score": -0.535294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  }
+]

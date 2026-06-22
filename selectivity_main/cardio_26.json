@@ -1,0 +1,401 @@
+[
+  {
+    "compound_name": "Tetradecane",
+    "area_percent": 0.26,
+    "selectivity_score": -0.063529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "2,4-Di-tert-butylphenol",
+    "area_percent": 0.26,
+    "selectivity_score": 0.156471,
+    "cardio_plant_count": 5,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Phenol, 3,5-bis(1,1-dimethylethyl)",
+    "area_percent": 0.26,
+    "selectivity_score": 0.007647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Dodecanoic acid",
+    "area_percent": 2.83,
+    "selectivity_score": 0.072353,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "3-Eicosene, (E)-",
+    "area_percent": 0.31,
+    "selectivity_score": 0.009118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "9-Eicosene, (E)-",
+    "area_percent": 0.31,
+    "selectivity_score": 0.009118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-Pentadecene",
+    "area_percent": 0.31,
+    "selectivity_score": -0.002647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Hexadecane",
+    "area_percent": 0.4,
+    "selectivity_score": -0.025294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Tetradecanoic acid",
+    "area_percent": 2.9,
+    "selectivity_score": -0.589412,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 5
+  },
+  {
+    "compound_name": "5-Eicosene, (E)-",
+    "area_percent": 0.77,
+    "selectivity_score": 0.022647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-Docosene",
+    "area_percent": 0.77,
+    "selectivity_score": 0.022647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Octadecane",
+    "area_percent": 0.84,
+    "selectivity_score": 0.004706,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Heptadecane, 2-methyl-",
+    "area_percent": 0.84,
+    "selectivity_score": 0.024706,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Docosyl propyl ether",
+    "area_percent": 1.09,
+    "selectivity_score": 0.032059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Propyl tetracosyl ether",
+    "area_percent": 1.09,
+    "selectivity_score": 0.032059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Butyl octacosyl ether",
+    "area_percent": 1.09,
+    "selectivity_score": 0.032059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Heptylcyclohexane",
+    "area_percent": 0.45,
+    "selectivity_score": 0.013235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Cyclohexane, (4-methylpentyl)-",
+    "area_percent": 0.45,
+    "selectivity_score": 0.013235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Cyclohexane, butyl-",
+    "area_percent": 0.45,
+    "selectivity_score": 0.013235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "9-Heptadecanone",
+    "area_percent": 0.43,
+    "selectivity_score": 0.012647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Cycloundecanol, 1-methyl-",
+    "area_percent": 0.43,
+    "selectivity_score": 0.012647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Carbonic acid, prop-1-en-2-yl tetradecyl ester",
+    "area_percent": 0.56,
+    "selectivity_score": 0.016471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Carbonic acid, prop-1-en-2-yl tridecyl ester",
+    "area_percent": 0.56,
+    "selectivity_score": 0.016471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Pentadecanoic acid, 14-methyl-, methyl ester",
+    "area_percent": 1.63,
+    "selectivity_score": 0.035294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Hexadecanoic acid, methyl ester",
+    "area_percent": 1.63,
+    "selectivity_score": 0.01635,
+    "cardio_plant_count": 7,
+    "noncardio_plant_count": 9
+  },
+  {
+    "compound_name": "Dodecane, 1,2-dibromo-",
+    "area_percent": 0.85,
+    "selectivity_score": 0.025,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Isobutyl tetratriacontyl ether",
+    "area_percent": 0.85,
+    "selectivity_score": 0.025,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Z-8-Hexadecene",
+    "area_percent": 1.14,
+    "selectivity_score": 0.033529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Eicosyl propyl ether",
+    "area_percent": 1.14,
+    "selectivity_score": 0.033529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Carbonic acid, heptadecyl isobutyl ester",
+    "area_percent": 1.14,
+    "selectivity_score": 0.033529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "n-Hexadecanoic acid",
+    "area_percent": 0.85,
+    "selectivity_score": -1.530082,
+    "cardio_plant_count": 7,
+    "noncardio_plant_count": 8
+  },
+  {
+    "compound_name": "1-Octadecene",
+    "area_percent": 1.63,
+    "selectivity_score": -0.080588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Cycloeicosane",
+    "area_percent": 1.63,
+    "selectivity_score": 0.047941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methoxyacetic acid, 2-tetradecyl ester",
+    "area_percent": 0.44,
+    "selectivity_score": 0.012941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Nonadecane, 2-methyl-",
+    "area_percent": 0.44,
+    "selectivity_score": 0.012941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Undecane, 2,10-dimethyl-",
+    "area_percent": 0.44,
+    "selectivity_score": 0.012941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Estra-1,3,5(10)-trien-17.beta.-ol",
+    "area_percent": 0.18,
+    "selectivity_score": 0.005294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Pentadecafluorooctanoic acid, octadecyl ester",
+    "area_percent": 0.18,
+    "selectivity_score": 0.005294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "17-Pentatriacontene",
+    "area_percent": 0.18,
+    "selectivity_score": 0.005294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Cyclohexane, pentyl-",
+    "area_percent": 0.38,
+    "selectivity_score": 0.011176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Hexane, 1,6-dicyclohexyl-",
+    "area_percent": 0.38,
+    "selectivity_score": 0.011176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Heptafluorobutyric acid, hexadecyl ester",
+    "area_percent": 0.31,
+    "selectivity_score": 0.009118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Heptadecafluorononanoic acid, hexadecyl ester",
+    "area_percent": 0.31,
+    "selectivity_score": 0.009118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Octacosanol",
+    "area_percent": 0.31,
+    "selectivity_score": 0.009118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "9-Octadecenoic acid (Z)-, methyl ester",
+    "area_percent": 0.75,
+    "selectivity_score": 0.043529,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "cis-13-Octadecenoic acid, methyl ester",
+    "area_percent": 0.75,
+    "selectivity_score": 0.022059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "trans-13-Octadecenoic acid, methyl ester",
+    "area_percent": 0.75,
+    "selectivity_score": 0.022059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methyl stearate",
+    "area_percent": 0.59,
+    "selectivity_score": -0.287647,
+    "cardio_plant_count": 4,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "cis-Vaccenic acid",
+    "area_percent": 18.26,
+    "selectivity_score": 0.321471,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "9-Octadecenoic acid, (E)-",
+    "area_percent": 18.26,
+    "selectivity_score": 0.353529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "cis-13-Octadecenoic acid",
+    "area_percent": 18.26,
+    "selectivity_score": 0.572647,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Octadecanoic acid",
+    "area_percent": 1.62,
+    "selectivity_score": -0.445294,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 6
+  },
+  {
+    "compound_name": "1-Eicosene",
+    "area_percent": 0.52,
+    "selectivity_score": 0.015294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Cyclohexadecane, 1,2-diethyl-",
+    "area_percent": 0.52,
+    "selectivity_score": 0.015294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Heptadecyl trifluoroacetate",
+    "area_percent": 0.27,
+    "selectivity_score": 0.007941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Bis(2-ethylhexyl) phthalate",
+    "area_percent": 0.63,
+    "selectivity_score": -0.006471,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Diisooctyl phthalate",
+    "area_percent": 0.63,
+    "selectivity_score": 0.018529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

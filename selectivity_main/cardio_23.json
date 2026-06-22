@@ -1,0 +1,86 @@
+[
+  {
+    "compound_name": "3-methyl-2-(2-oxopropyl)furan",
+    "area_percent": 14.06,
+    "selectivity_score": 0.413529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methyl10,11-tetradecadienoate",
+    "area_percent": 77.07,
+    "selectivity_score": 2.266765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3-n-hexylthiolane, s,s-dioxide",
+    "area_percent": 18.15,
+    "selectivity_score": 0.533824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1,10-hexadecanediol",
+    "area_percent": 0.94,
+    "selectivity_score": 0.027647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-nonylcycloheptane",
+    "area_percent": 0.57,
+    "selectivity_score": 0.016765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Oleicacid",
+    "area_percent": 0.0017,
+    "selectivity_score": 0.064168,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Z,z-6,28-heptatriactontadien-2",
+    "area_percent": 0.065,
+    "selectivity_score": 0.001912,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Z,z,z-8,9-epoxyeicosa-5,11,14-",
+    "area_percent": 0.43,
+    "selectivity_score": 0.012647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Eucalyptol",
+    "area_percent": 3.9,
+    "selectivity_score": 0.213235,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "5,5-dimethyl-cyclohex-3-en-1-ol",
+    "area_percent": 0.22,
+    "selectivity_score": 0.006471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3-n-hexylthiane, s, s-dioxide",
+    "area_percent": 0.13,
+    "selectivity_score": 0.003824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-ethylthiolane, s, s-dioxide",
+    "area_percent": 0.31,
+    "selectivity_score": 0.009118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

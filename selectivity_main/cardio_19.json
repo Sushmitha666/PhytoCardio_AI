@@ -1,0 +1,65 @@
+[
+  {
+    "compound_name": "Butylated hydroxytoluene",
+    "area_percent": 20.92,
+    "selectivity_score": 0.601176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Hexadecenoic acid, methyl ester",
+    "area_percent": 2.9,
+    "selectivity_score": 0.085294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "9,12-Octadecadienoic acid (Z, Z), methyl ester",
+    "area_percent": 34.85,
+    "selectivity_score": 1.025,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Beta sitosterol; gamma-sitosterol",
+    "area_percent": 1.15,
+    "selectivity_score": 0.033824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Gamma-sitostenone",
+    "area_percent": 35.85,
+    "selectivity_score": 1.054412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Cyclopropane octanal",
+    "area_percent": 2.24,
+    "selectivity_score": 0.065882,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Oleic acids",
+    "area_percent": 2.11,
+    "selectivity_score": 0.062059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Dodecatrienol",
+    "area_percent": 2.11,
+    "selectivity_score": 0.062059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "7-pentadecyne",
+    "area_percent": 2.11,
+    "selectivity_score": 0.062059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

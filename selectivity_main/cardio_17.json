@@ -1,0 +1,65 @@
+[
+  {
+    "compound_name": "Propane, 1,1-diethoxy-",
+    "area_percent": 3.29,
+    "selectivity_score": 0.096765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Glycerin",
+    "area_percent": 4.12,
+    "selectivity_score": 0.320465,
+    "cardio_plant_count": 4,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Benzoic Acid",
+    "area_percent": 9.47,
+    "selectivity_score": 0.408235,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "7-Azaindole-3-carboxaldehyde",
+    "area_percent": 23.87,
+    "selectivity_score": 0.702059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "D-Galactose, 6-deoxy",
+    "area_percent": 31.28,
+    "selectivity_score": 0.92,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Ar-tumerone",
+    "area_percent": 1.65,
+    "selectivity_score": 0.048529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "4-((1E)-3-Hydroxy-1-propenyl) 2-methoxyphenol",
+    "area_percent": 5.35,
+    "selectivity_score": 0.157353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Phytol",
+    "area_percent": 9.47,
+    "selectivity_score": -0.654241,
+    "cardio_plant_count": 6,
+    "noncardio_plant_count": 9
+  },
+  {
+    "compound_name": "1,3-Dimethoxy-5-(1-methyl heptyl)-benzene",
+    "area_percent": 11.52,
+    "selectivity_score": 0.338824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "compound_name": "Glycerin",
+    "area_percent": 1.2958,
+    "selectivity_score": 0.320465,
+    "cardio_plant_count": 4,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Furanmethanol",
+    "area_percent": 5.4114,
+    "selectivity_score": 0.159159,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1,2-Cyclopentanedione",
+    "area_percent": 1.3641,
+    "selectivity_score": 0.045309,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Butanedioic acid, 2-hydroxy-2-methyl-, dimethyl ester",
+    "area_percent": 1.0719,
+    "selectivity_score": 0.031526,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Isomaltol",
+    "area_percent": 2.2491,
+    "selectivity_score": 0.06615,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "5-cis-Methyl-1R,3-cis-cyclohexanediol",
+    "area_percent": 0.7872,
+    "selectivity_score": 0.023153,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3-Acetylthymine",
+    "area_percent": 1.7138,
+    "selectivity_score": 0.050406,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-Butanol, 3-methyl-, formate",
+    "area_percent": 10.8687,
+    "selectivity_score": 0.319668,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Maltol",
+    "area_percent": 14.1262,
+    "selectivity_score": 0.415476,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "4H-Pyran-4-one, 2,3-dihydro-3,5-dihydroxy-6-methyl-",
+    "area_percent": 1.9263,
+    "selectivity_score": 0.048421,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "2(3H)-Furanone, dihydro-4-hydroxy-",
+    "area_percent": 2.6141,
+    "selectivity_score": 0.077768,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Heptanediamide, N,N'-di-benzoyloxy-",
+    "area_percent": 0.9567,
+    "selectivity_score": 0.028138,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "6-Acetyl-alpha-d-mannose",
+    "area_percent": 0.4625,
+    "selectivity_score": 0.013603,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3,5-Heptadienal, 2-ethylidene-6-methyl-",
+    "area_percent": 0.4873,
+    "selectivity_score": 0.014332,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Hexadecanoic acid, methyl ester",
+    "area_percent": 10.8359,
+    "selectivity_score": 0.01635,
+    "cardio_plant_count": 7,
+    "noncardio_plant_count": 9
+  },
+  {
+    "compound_name": "9,12-Octadecadienoic acid, methyl ester",
+    "area_percent": 12.721,
+    "selectivity_score": 0.342971,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "Oleic acid, methyl ester",
+    "area_percent": 13.2264,
+    "selectivity_score": 0.389012,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Palmitic acid  alpha-monoglyceride",
+    "area_percent": 2.8107,
+    "selectivity_score": 0.082668,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2,4-Hexadienedioic acid, 3,4-diethyl-, dimethyl ester",
+    "area_percent": 10.0874,
+    "selectivity_score": 0.296688,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-[2-(5-Hydroxy-1,1-dimethylhexyl)-3-methyl-2-cyclopropen-1-yl] ethanone",
+    "area_percent": 4.9834,
+    "selectivity_score": 0.146571,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

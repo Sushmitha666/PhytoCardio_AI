@@ -1,0 +1,142 @@
+[
+  {
+    "compound_name": "Geraniol",
+    "area_percent": 1.24,
+    "selectivity_score": 0.017941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "2-methoxy-4-vinylphenol",
+    "area_percent": 1.1,
+    "selectivity_score": -0.116765,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 5
+  },
+  {
+    "compound_name": "Geranic acid",
+    "area_percent": 0.76,
+    "selectivity_score": 0.022353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Geranyl acetate",
+    "area_percent": 0.87,
+    "selectivity_score": 0.025588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "6-hydroxy-3,7-dimethyl-2,7-octadienyl acetate",
+    "area_percent": 1.47,
+    "selectivity_score": 0.043235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2,2,4-trimethyl-1,3-pentanediol di isobutyrate",
+    "area_percent": 0.35,
+    "selectivity_score": 0.010294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Alpha cadinol",
+    "area_percent": 0.59,
+    "selectivity_score": 0.017353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "N,N-dimethyltryptamine",
+    "area_percent": 2.92,
+    "selectivity_score": 0.068235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "2,6,10-dodecatrien-1-ol,3,7,11-trimethyl acetate",
+    "area_percent": 0.7,
+    "selectivity_score": 0.020588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Hexadecanoid acid",
+    "area_percent": 1.48,
+    "selectivity_score": 0.043529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "n-hexadecanoid acid",
+    "area_percent": 3.5,
+    "selectivity_score": 0.102941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "9,12,15-octadecatrienoic acid",
+    "area_percent": 1.6,
+    "selectivity_score": 0.098824,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Phytol",
+    "area_percent": 3.57,
+    "selectivity_score": -0.654241,
+    "cardio_plant_count": 6,
+    "noncardio_plant_count": 9
+  },
+  {
+    "compound_name": "9,12-octadecadienoic acid",
+    "area_percent": 1.82,
+    "selectivity_score": -0.952059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Lineloic acid ethyl ester",
+    "area_percent": 2.91,
+    "selectivity_score": 0.085588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Furo[2,3-b]quinoline,4,7,8-trimethoxy",
+    "area_percent": 0.45,
+    "selectivity_score": 0.013235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "(+)-Sesamin",
+    "area_percent": 4.25,
+    "selectivity_score": 0.125,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Stigmasterol",
+    "area_percent": 0.63,
+    "selectivity_score": -0.278947,
+    "cardio_plant_count": 4,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "Gamma sitosterol",
+    "area_percent": 3.52,
+    "selectivity_score": -0.408529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Beta amyrin",
+    "area_percent": 0.59,
+    "selectivity_score": 0.017353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

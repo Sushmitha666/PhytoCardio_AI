@@ -1,0 +1,114 @@
+[
+  {
+    "compound_name": "α-Phellandrene",
+    "area_percent": 0.11,
+    "selectivity_score": -0.003235,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "α-Pinene",
+    "area_percent": 0.95,
+    "selectivity_score": 0.307647,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "4-ethyl-octane",
+    "area_percent": 0.15,
+    "selectivity_score": -0.004412,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Sabinene",
+    "area_percent": 0.69,
+    "selectivity_score": -0.075588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "β-Pinene",
+    "area_percent": 0.65,
+    "selectivity_score": 0.102647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "β-Myrcene",
+    "area_percent": 0.12,
+    "selectivity_score": -0.006471,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "δ-3-Carene",
+    "area_percent": 0.9,
+    "selectivity_score": -0.197059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Limonene",
+    "area_percent": 1.1,
+    "selectivity_score": -0.032353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "δ-Elemene",
+    "area_percent": 0.52,
+    "selectivity_score": -0.015294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "α-Copaene",
+    "area_percent": 0.75,
+    "selectivity_score": -0.022059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Isocaryophyllene",
+    "area_percent": 0.28,
+    "selectivity_score": -0.008235,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "β-Caryophyllene",
+    "area_percent": 87.61,
+    "selectivity_score": -2.498824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "δ-Cadinol",
+    "area_percent": 0.16,
+    "selectivity_score": -0.004706,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "α-Caryophyllene",
+    "area_percent": 1.43,
+    "selectivity_score": -0.042059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "δ-Cadinene",
+    "area_percent": 0.17,
+    "selectivity_score": -0.005,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Caryophyllene oxide",
+    "area_percent": 0.18,
+    "selectivity_score": -0.065,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  }
+]

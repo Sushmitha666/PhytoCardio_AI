@@ -1,0 +1,86 @@
+[
+  {
+    "compound_name": "1,8-cineole",
+    "area_percent": 1.15,
+    "selectivity_score": -0.033824,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Diethyl toluamide",
+    "area_percent": 4.9,
+    "selectivity_score": -0.144118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Hexadecanoic acid methyl ester",
+    "area_percent": 6.57,
+    "selectivity_score": -1.508529,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "Hexadecanoic acid ethyl ester",
+    "area_percent": 0.73,
+    "selectivity_score": 0.692612,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "9,12-Octadecadienoic methyl ester",
+    "area_percent": 4.32,
+    "selectivity_score": -0.678824,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "9-Octadecenoic acid methyl ester",
+    "area_percent": 14.6,
+    "selectivity_score": -2.313235,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "9,12-Octadecadienoic ethyl ester",
+    "area_percent": 0.73,
+    "selectivity_score": -0.021471,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "9-Octadecenoic acid ethyl ester",
+    "area_percent": 3.04,
+    "selectivity_score": -0.089412,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Eicosanoic acid methyl ester",
+    "area_percent": 0.85,
+    "selectivity_score": -0.334118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "Docosanoic acid methyl ester",
+    "area_percent": 2.5,
+    "selectivity_score": -0.680588,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Tetracosanoic acid methyl ester",
+    "area_percent": 6.57,
+    "selectivity_score": -0.526176,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Fatty acid esters",
+    "area_percent": 39.91,
+    "selectivity_score": -7.245294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "compound_name": "Phenol",
+    "area_percent": 3.7,
+    "selectivity_score": 0.252853,
+    "cardio_plant_count": 4,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3-Aminoacrylonitrile",
+    "area_percent": 1.51,
+    "selectivity_score": 0.044412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Thiophene",
+    "area_percent": 3.77,
+    "selectivity_score": 0.152647,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Catechol",
+    "area_percent": 8.54,
+    "selectivity_score": 0.285294,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Methoxy-4-vinylphenol",
+    "area_percent": 1.36,
+    "selectivity_score": -0.116765,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 5
+  },
+  {
+    "compound_name": "Benzenamine",
+    "area_percent": 3.32,
+    "selectivity_score": 0.097647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "α-D-Galactopyranoside, methyl",
+    "area_percent": 2.18,
+    "selectivity_score": 0.064118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Propionic acid, 2,3-dimethylphenyl ester",
+    "area_percent": 17.4,
+    "selectivity_score": 0.511765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Octyl-β-D-glucopyranoside",
+    "area_percent": 6.52,
+    "selectivity_score": 0.191765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Benzenepropanoic acid",
+    "area_percent": 1.09,
+    "selectivity_score": 0.011471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "n-Hexadecanoic acid",
+    "area_percent": 3.46,
+    "selectivity_score": -1.530082,
+    "cardio_plant_count": 7,
+    "noncardio_plant_count": 8
+  },
+  {
+    "compound_name": "Lactose",
+    "area_percent": 1.07,
+    "selectivity_score": 0.057941,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "9-Octadecenamide",
+    "area_percent": 2.26,
+    "selectivity_score": -0.107647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  }
+]

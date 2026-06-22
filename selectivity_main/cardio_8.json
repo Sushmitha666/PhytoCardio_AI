@@ -1,0 +1,331 @@
+[
+  {
+    "compound_name": "Dodecanoic acid, 3-hydroxy-",
+    "area_percent": 0.22,
+    "selectivity_score": 0.006471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "N-Glycylglycine",
+    "area_percent": 0.36,
+    "selectivity_score": 0.010588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2,5,5-Trimethyl-3-hexyn-2-ol",
+    "area_percent": 0.87,
+    "selectivity_score": 0.025588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3-Furancarboxylic acid",
+    "area_percent": 0.26,
+    "selectivity_score": 0.007647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Cyclohexanamine, N-3-butenyl-N-methyl-",
+    "area_percent": 1.46,
+    "selectivity_score": 0.042941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methyl 2-furoate",
+    "area_percent": 1.91,
+    "selectivity_score": 0.056176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Butenedioic acid (E)-, monomethyl ester",
+    "area_percent": 0.47,
+    "selectivity_score": 0.013824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Hexadecanoic acid, 1,1-dimethylethyl ester",
+    "area_percent": 0.21,
+    "selectivity_score": 0.006176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Levoglucosenone",
+    "area_percent": 0.4,
+    "selectivity_score": -0.029412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Heptane, 4-ethyl-",
+    "area_percent": 0.59,
+    "selectivity_score": 0.017353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Glutaric acid, 3-heptyl propyl ester",
+    "area_percent": 0.49,
+    "selectivity_score": 0.014412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "H-Pyran-4-one, 2,3-dihydro-3,5-dihydroxy-6",
+    "area_percent": 2.1,
+    "selectivity_score": 0.061765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-(2-Thienyl)-1-propanone",
+    "area_percent": 2.31,
+    "selectivity_score": 0.067941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Furanethanol, .beta.-methoxy-(S)-",
+    "area_percent": 0.01,
+    "selectivity_score": 0.000294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2(3H)-Furanone, dihydro-4-hydroxy-",
+    "area_percent": 0.03,
+    "selectivity_score": 0.077768,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "4H-Pyran-4-one, 3,5-dihydroxy-2-methyl",
+    "area_percent": 0.06,
+    "selectivity_score": 0.001765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1,3-Propanediol, 2-(hydroxymethyl)-2-nitro-",
+    "area_percent": 0.4,
+    "selectivity_score": 0.011765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Propyl-1-pentanol",
+    "area_percent": 0.24,
+    "selectivity_score": 0.007059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-Ethyl-2-hydroxymethyl imidazole",
+    "area_percent": 15.22,
+    "selectivity_score": 0.447647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Fumaric acid, butyl 3-methylbut-3-enyl ester",
+    "area_percent": 1.8,
+    "selectivity_score": 0.052941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "7-Dimethyl(prop-2- enyl)silyloxytridecane",
+    "area_percent": 0.58,
+    "selectivity_score": 0.017059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "cis-13-Octadecenoic acid",
+    "area_percent": 0.21,
+    "selectivity_score": 0.572647,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "5-(Hydroxymethyl)-2- (dimethoxymethyl)furan",
+    "area_percent": 2.26,
+    "selectivity_score": 0.066471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Decanoic acid, 3-methyl-",
+    "area_percent": 1.3,
+    "selectivity_score": 0.038235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2,4-Dimethyl-3-pentanol acetate",
+    "area_percent": 0.86,
+    "selectivity_score": 0.039412,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Silane, dimethyldi(but-3-enyloxy)-",
+    "area_percent": 0.54,
+    "selectivity_score": 0.015882,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": ".alpha.-Methyl mannofuranoside",
+    "area_percent": 0.22,
+    "selectivity_score": 0.006471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Glutamine",
+    "area_percent": 2.36,
+    "selectivity_score": 0.069412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3-Chloro-6-methoxy-2-methyl benzoic acid, m",
+    "area_percent": 0.43,
+    "selectivity_score": 0.012647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Carbonic acid, butyl ethyl ester",
+    "area_percent": 0.13,
+    "selectivity_score": 0.003824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "(S)-(-)-1,2,4-Butanetriol, 4-acetate",
+    "area_percent": 0.07,
+    "selectivity_score": 0.002059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-Methyl-1-n-pentyloxy-1- silacyclobutane",
+    "area_percent": 0.19,
+    "selectivity_score": 0.005588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "D-Mannoheptulose",
+    "area_percent": 0.25,
+    "selectivity_score": 0.007353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-t-Butyl-4-oxo oxazolidine-3-carboxylic acid",
+    "area_percent": 0.1,
+    "selectivity_score": 0.002941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "D-Allose",
+    "area_percent": 5.4,
+    "selectivity_score": 0.158824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": ".beta.-D-Glucopyranose, 1,6-anhydro-",
+    "area_percent": 3.89,
+    "selectivity_score": 0.114412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "9.779 0.20 1,2-O-Isopropylidene-Dxylofuranose,",
+    "area_percent": 0.2,
+    "selectivity_score": 0.005882,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Acetic acid, 2-ethylbutyl ester",
+    "area_percent": 0.42,
+    "selectivity_score": 0.012353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3-Methylmannoside",
+    "area_percent": 0.13,
+    "selectivity_score": 0.822265,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "4-Hydroxy-3-[3-(2-hydroxy-5- methoxy-phenyl",
+    "area_percent": 0.32,
+    "selectivity_score": 0.009412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1,6-Anhydro-.beta.-Dglucofuranose",
+    "area_percent": 3.97,
+    "selectivity_score": 0.116765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Hydrazinecarboxamide, 2-(2-methylcyclohexy",
+    "area_percent": 0.5,
+    "selectivity_score": 0.014706,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3-O-Methyl-d-glucose",
+    "area_percent": 37.25,
+    "selectivity_score": 2.394412,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-(2-Fluorophenyl)pyrazole-4- carboxylic acid",
+    "area_percent": 0.3,
+    "selectivity_score": 0.008824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "4-Hydroxy-2-hydroxymethyl-6- methylpyrimidi",
+    "area_percent": 0.49,
+    "selectivity_score": 0.014412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "R-(+)-Methyl-3-isopropyl-6- oxoheptanoate",
+    "area_percent": 0.29,
+    "selectivity_score": 0.008529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "E-8-Methyl-7-dodecane-1-ol acetate",
+    "area_percent": 0.32,
+    "selectivity_score": 0.009412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

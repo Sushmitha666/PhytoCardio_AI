@@ -1,0 +1,121 @@
+[
+  {
+    "compound_name": "1,1,2,3-tetramethylcyclohexane",
+    "area_percent": 1.92,
+    "selectivity_score": -0.056471,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "1-ethyl-4-methylbenzene",
+    "area_percent": 3.28,
+    "selectivity_score": -0.096471,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "p-cymene",
+    "area_percent": 6.3,
+    "selectivity_score": 0.772059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Tridecane",
+    "area_percent": 0.82,
+    "selectivity_score": -0.024118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Tetradecane",
+    "area_percent": 0.54,
+    "selectivity_score": -0.063529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "Nonanedioic acid diemthyl ester",
+    "area_percent": 0.68,
+    "selectivity_score": -0.02,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Hexadecane",
+    "area_percent": 0.68,
+    "selectivity_score": -0.025294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Tetradecanoic acid methyl ester",
+    "area_percent": 1.1,
+    "selectivity_score": -0.176471,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Pentadecanoic acid methyl ester",
+    "area_percent": 0.27,
+    "selectivity_score": -0.007941,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Hexadecanoic acid methyl ester",
+    "area_percent": 19.72,
+    "selectivity_score": -1.508529,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "9,12-Octadecadienoic methyl ester",
+    "area_percent": 14.0,
+    "selectivity_score": -0.678824,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "9-Octadecenoic acid methyl ester",
+    "area_percent": 31.8,
+    "selectivity_score": -2.313235,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "Octadecanoic acid methyl ester",
+    "area_percent": 3.15,
+    "selectivity_score": -0.180294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Eicosanoic acid methyl ester",
+    "area_percent": 0.55,
+    "selectivity_score": -0.334118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "Tetracosane",
+    "area_percent": 0.55,
+    "selectivity_score": -0.199118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 5
+  },
+  {
+    "compound_name": "Fatty acid esters",
+    "area_percent": 71.27,
+    "selectivity_score": -7.245294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "Hydrocarbons",
+    "area_percent": 7.79,
+    "selectivity_score": -0.535294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  }
+]

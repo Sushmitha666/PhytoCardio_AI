@@ -1,0 +1,100 @@
+[
+  {
+    "compound_name": "Hexanal",
+    "area_percent": 0.98,
+    "selectivity_score": 1.107941,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "α-Thujene",
+    "area_percent": 42.97,
+    "selectivity_score": 1.257941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "α-Pinene",
+    "area_percent": 8.25,
+    "selectivity_score": 0.307647,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Camphene",
+    "area_percent": 0.06,
+    "selectivity_score": 0.000882,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Sabinene",
+    "area_percent": 2.38,
+    "selectivity_score": -0.075588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "β-Pinene",
+    "area_percent": 4.96,
+    "selectivity_score": 0.102647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "α-Terpinene",
+    "area_percent": 0.27,
+    "selectivity_score": 0.007941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "p-Cymene",
+    "area_percent": 33.71,
+    "selectivity_score": 0.772059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "D-Limonene",
+    "area_percent": 2.07,
+    "selectivity_score": 0.080588,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Eucalyptol",
+    "area_percent": 0.06,
+    "selectivity_score": 0.213235,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "γ-Terpinene",
+    "area_percent": 0.64,
+    "selectivity_score": 0.008235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Terpinolene",
+    "area_percent": 0.06,
+    "selectivity_score": 0.001765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Thymoquinone",
+    "area_percent": 1.9,
+    "selectivity_score": 0.087647,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Cuminone",
+    "area_percent": 0.4,
+    "selectivity_score": 0.011765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

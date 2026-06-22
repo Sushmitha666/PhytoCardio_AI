@@ -1,0 +1,10 @@
+{
+  "min_train_cpi": 0.0,
+  "max_train_cpi": 464.7723288000001,
+  "n_plants": 68,
+  "feature_names": [
+    "sel_cpi_norm",
+    "sel_area_pct",
+    "pct_selective"
+  ]
+}

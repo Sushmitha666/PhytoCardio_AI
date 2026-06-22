@@ -1,0 +1,142 @@
+[
+  {
+    "compound_name": "Ethyl alcohol",
+    "area_percent": 2.01,
+    "selectivity_score": 0.059118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Pentane, 2-methyl-",
+    "area_percent": 0.05,
+    "selectivity_score": 0.001471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Pentane, 3-methyl-",
+    "area_percent": 0.05,
+    "selectivity_score": 0.001471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Hexane",
+    "area_percent": 0.08,
+    "selectivity_score": 0.002353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Acetic acid",
+    "area_percent": 0.04,
+    "selectivity_score": 0.239412,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2,3-Butanediol",
+    "area_percent": 0.08,
+    "selectivity_score": 0.060588,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Diisopropyl sulfide",
+    "area_percent": 1.21,
+    "selectivity_score": 0.035588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Propanoic acid, 3,3’-thiobis-didodecyl ester",
+    "area_percent": 16.58,
+    "selectivity_score": 0.487647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Stanozolol,n,o-bis (trimethylsilyl) derivative",
+    "area_percent": 0.15,
+    "selectivity_score": 0.004412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Pyridone,3,5-diiodo-N-methyl-1-dimethyl(phenyl)silyloxyhexadecane",
+    "area_percent": 1.65,
+    "selectivity_score": 0.048529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1,3-Dipentyl-heptabarbital",
+    "area_percent": 0.56,
+    "selectivity_score": 0.016471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methyl 2-(4-Chlorophenyl)-6-methoxy-7-Chlorocinchonate",
+    "area_percent": 1.7,
+    "selectivity_score": 0.05,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-(3-Chlorophenoxy)-N’-(2,4-dichlorobenzylidene)acethydrazide",
+    "area_percent": 8.83,
+    "selectivity_score": 0.259706,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Glycerol Tricaprylate",
+    "area_percent": 23.31,
+    "selectivity_score": 0.685588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Pyrazole,1-methyl-4-nitro-",
+    "area_percent": 5.4,
+    "selectivity_score": 0.158824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Isopropylphosphonic acid, fluoro anhydryde-,decyl ester",
+    "area_percent": 2.1,
+    "selectivity_score": 0.061765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Piperine",
+    "area_percent": 6.22,
+    "selectivity_score": 0.077059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Dichloroacetic acid, heptadecyl ester",
+    "area_percent": 0.45,
+    "selectivity_score": 0.013235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1,3-Dipentyl-heptabarbital",
+    "area_percent": 4.44,
+    "selectivity_score": 0.016471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Glycerol Tricaprylate",
+    "area_percent": 3.48,
+    "selectivity_score": 0.685588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

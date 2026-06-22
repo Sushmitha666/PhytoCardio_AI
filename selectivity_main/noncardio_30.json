@@ -1,0 +1,107 @@
+[
+  {
+    "compound_name": "γ-Terpinene",
+    "area_percent": 0.36,
+    "selectivity_score": 0.008235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Dihydrocarvylacetate",
+    "area_percent": 0.1,
+    "selectivity_score": -0.002941,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "1-Decalone(cis-trans)",
+    "area_percent": 1.26,
+    "selectivity_score": -0.037059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "cis-7-Decen-1-al",
+    "area_percent": 0.13,
+    "selectivity_score": -0.003824,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "2,6-Octadien-1-ol, 3,7-dimethyl-,acetate, (E)-(Geranylacetate)",
+    "area_percent": 1.35,
+    "selectivity_score": -0.039706,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "CaryophylleneEpoxide",
+    "area_percent": 0.3,
+    "selectivity_score": -0.008824,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Tetradecanoicacid",
+    "area_percent": 0.31,
+    "selectivity_score": -0.054412,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Palmiticanhydride",
+    "area_percent": 19.12,
+    "selectivity_score": -0.562353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cyclopropaneoctanoic acid",
+    "area_percent": 22.67,
+    "selectivity_score": -0.666765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Pentadecanoicacid",
+    "area_percent": 2.42,
+    "selectivity_score": -0.071176,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Octadecanoicacid",
+    "area_percent": 2.42,
+    "selectivity_score": -0.149118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "n-Hexadecanoicacid",
+    "area_percent": 2.42,
+    "selectivity_score": -0.071176,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "3-Decyn-1-ol",
+    "area_percent": 7.46,
+    "selectivity_score": -0.219412,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "2H-1-Benzopyran-2-one",
+    "area_percent": 0.25,
+    "selectivity_score": -0.007353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "gamma-Elemene",
+    "area_percent": 1.64,
+    "selectivity_score": -0.048235,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  }
+]

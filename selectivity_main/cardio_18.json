@@ -1,0 +1,163 @@
+[
+  {
+    "compound_name": "Oxirane",
+    "area_percent": 1.73,
+    "selectivity_score": 0.050882,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-methyl-3-(1-methylethyl) benzene",
+    "area_percent": 0.9,
+    "selectivity_score": 0.026471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1,2,3,4-tetramethylbenzene",
+    "area_percent": 1.29,
+    "selectivity_score": 0.037941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Naphthalene",
+    "area_percent": 3.24,
+    "selectivity_score": 0.215,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-Piperazinecarboxaldehyde",
+    "area_percent": 2.58,
+    "selectivity_score": 0.075882,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2,3-dihydrobenzofuran",
+    "area_percent": 0.72,
+    "selectivity_score": 0.021176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-(2-hydroxy-5-methylphenyl) ethanone",
+    "area_percent": 6.0,
+    "selectivity_score": 0.176471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Acetic acid, bis[(trimethylsilyl)oxy]-",
+    "area_percent": 1.33,
+    "selectivity_score": 0.039118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-(tetrahydro-2-furanyl)Piperidine",
+    "area_percent": 1.06,
+    "selectivity_score": 0.031176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "l-Phenylalanine, methyl ester",
+    "area_percent": 2.97,
+    "selectivity_score": 0.087353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Tetradecamethyl cycloheptasiloxane",
+    "area_percent": 7.51,
+    "selectivity_score": 0.220882,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3-Methyl-4-phenyl-1H-pyrrole",
+    "area_percent": 1.13,
+    "selectivity_score": 0.033235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Hexadecamethyl cyclooctasiloxane",
+    "area_percent": 2.95,
+    "selectivity_score": 0.086765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "5,6-Dimethoxybenzimidazole",
+    "area_percent": 1.98,
+    "selectivity_score": 0.058235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Octadecamethyl cyclononasiloxane",
+    "area_percent": 2.79,
+    "selectivity_score": 0.082059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methyl palmitate",
+    "area_percent": 6.29,
+    "selectivity_score": -0.315294,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "n-Hexadecanoic acid",
+    "area_percent": 11.05,
+    "selectivity_score": -1.530082,
+    "cardio_plant_count": 7,
+    "noncardio_plant_count": 8
+  },
+  {
+    "compound_name": "3,6-Bis(N-dimethylamino)-9-ethylcarbazole",
+    "area_percent": 2.27,
+    "selectivity_score": 0.066765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "methyl ester 9,12-Octadecadienoic acid",
+    "area_percent": 2.19,
+    "selectivity_score": 0.064412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methyl ester 9,12,15-Octadecatrienoic acid",
+    "area_percent": 8.92,
+    "selectivity_score": 0.262353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Phytol",
+    "area_percent": 9.18,
+    "selectivity_score": -0.654241,
+    "cardio_plant_count": 6,
+    "noncardio_plant_count": 9
+  },
+  {
+    "compound_name": "(Z,Z,Z) 9,12,15-Octadecatrien-1-ol",
+    "area_percent": 20.37,
+    "selectivity_score": 0.599118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Amonafide",
+    "area_percent": 1.55,
+    "selectivity_score": 0.045588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

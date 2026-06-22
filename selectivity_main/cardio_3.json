@@ -1,0 +1,226 @@
+[
+  {
+    "compound_name": "p-Cresol",
+    "area_percent": 0.82,
+    "selectivity_score": 0.024118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Phenylethyl Alcohol",
+    "area_percent": 0.25,
+    "selectivity_score": 0.016268,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "4H-Pyran-4-one, 2,3-dihydro-3,5-dihydroxy-6-methyl-",
+    "area_percent": 0.27,
+    "selectivity_score": 0.048421,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "5-Hydroxymethylfurfural",
+    "area_percent": 0.68,
+    "selectivity_score": 1.201176,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Benzeneethanol, 4-hydroxy-",
+    "area_percent": 0.18,
+    "selectivity_score": 0.005294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Benzene, 1-(1,5-dimethyl-4-hexenyl)-4-methyl-",
+    "area_percent": 0.39,
+    "selectivity_score": 0.011471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Lactose",
+    "area_percent": 0.9,
+    "selectivity_score": 0.057941,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Dodecanoic acid",
+    "area_percent": 0.22,
+    "selectivity_score": 0.072353,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Tetradecanoic acid",
+    "area_percent": 0.33,
+    "selectivity_score": -0.589412,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 5
+  },
+  {
+    "compound_name": "3,7,11,15-Tetramethyl-2-Hexadecen-1-ol",
+    "area_percent": 0.44,
+    "selectivity_score": -0.175294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 6
+  },
+  {
+    "compound_name": "Hexadecanoic acid, methyl ester",
+    "area_percent": 0.15,
+    "selectivity_score": 0.01635,
+    "cardio_plant_count": 7,
+    "noncardio_plant_count": 9
+  },
+  {
+    "compound_name": "Palmitoleic acid",
+    "area_percent": 1.34,
+    "selectivity_score": 0.039412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "n-Hexadecanoic acid",
+    "area_percent": 9.36,
+    "selectivity_score": -1.530082,
+    "cardio_plant_count": 7,
+    "noncardio_plant_count": 8
+  },
+  {
+    "compound_name": "9,12-Octadecadienoic acid (Z,Z)-",
+    "area_percent": 1.89,
+    "selectivity_score": -0.394774,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Oleic Acid",
+    "area_percent": 3.44,
+    "selectivity_score": 0.089118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "cis-13-Octadecenoic acid",
+    "area_percent": 1.0,
+    "selectivity_score": 0.572647,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Octadecanoic acid",
+    "area_percent": 1.02,
+    "selectivity_score": -0.445294,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 6
+  },
+  {
+    "compound_name": "3,4-Dihydroisoquinoline, 1-[3-(4-methoxybenzyl)-6-methoxy-",
+    "area_percent": 3.17,
+    "selectivity_score": 0.093235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "4H-Dibenzo[g,i]quinoline, 5,6,6a,7-tetrahydro-10,11-dimethoxy-6-methyl-, (R)-",
+    "area_percent": 30.82,
+    "selectivity_score": 0.906471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3,4-Dihydroisoquinoline, 1-[3-methoxybenzyl]-6-methoxy-(+)-Roemerine",
+    "area_percent": 5.83,
+    "selectivity_score": 0.171471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "(+)-Roemerine",
+    "area_percent": 1.54,
+    "selectivity_score": 0.045294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2,3,9,10-Tetrahydro-1,8-dioxa-7,12-diazadicyclopenta(b,i)phenanthrene",
+    "area_percent": 0.81,
+    "selectivity_score": 0.023824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Spiro[2,5-cyclohexadiene-1,7'(1H)-cyclopent[1,2-b]isoquinolin]-4-one, 2',3',8',8a-tetrahydro-5',6'-dimethoxy-1'-methyl-, (R)-",
+    "area_percent": 2.35,
+    "selectivity_score": 0.069118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Furo[3,4-e]-1,3-benzodioxol-8(6H)-one, 6-(1,2,3,4-tetrahydro-6,7-dimethoxy-2-methyl-1-isoquinolinyl)-, (R)-(R*,S*)",
+    "area_percent": 7.06,
+    "selectivity_score": 0.207647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Tetrahydroisoquinolin-6-ol-1-carboxylic acid, 7-methoxy-1-methyl, methyl ester",
+    "area_percent": 3.06,
+    "selectivity_score": 0.09,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-(p-Methoxyphenyl)-8-methyl-8H-thieno[2,3-c]indole",
+    "area_percent": 5.37,
+    "selectivity_score": 0.157941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Condyfolan-16-carboxylic acid, 2,14,16,19-tetrahydro-, methyl ester",
+    "area_percent": 1.79,
+    "selectivity_score": 0.052647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1,3,5-Cyclohexanetrione, tris(dimethylaminomethylene)-",
+    "area_percent": 2.45,
+    "selectivity_score": 0.072059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Stigmastan-3-ol, 5-chloro-, acetate, (3β,5α)-",
+    "area_percent": 1.89,
+    "selectivity_score": 0.055588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Dodecane, 1-cyclopentyl-4-(3-cyclopentylpropyl)-",
+    "area_percent": 7.37,
+    "selectivity_score": 0.216765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Campesterol",
+    "area_percent": 2.54,
+    "selectivity_score": -0.017759,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Stigmasterol",
+    "area_percent": 1.28,
+    "selectivity_score": -0.278947,
+    "cardio_plant_count": 4,
+    "noncardio_plant_count": 4
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "compound_name": "11-Hexadecenoic acid,methyl ester",
+    "area_percent": 0.03,
+    "selectivity_score": -0.000882,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Palmitic acid,methyl ester",
+    "area_percent": 0.03,
+    "selectivity_score": -0.000882,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Margaric acid methyl ester",
+    "area_percent": 3.86,
+    "selectivity_score": -0.113529,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Linoleic acid,methyl ester",
+    "area_percent": 0.08,
+    "selectivity_score": -0.002353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Elaidic acid,methyl ester",
+    "area_percent": 6.87,
+    "selectivity_score": -0.202059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Oleic acid,methyl ester",
+    "area_percent": 7.36,
+    "selectivity_score": -0.216471,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Stearic acid,methyl ester",
+    "area_percent": 0.6,
+    "selectivity_score": -0.017647,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Punicic acid,methyl ester",
+    "area_percent": 77.37,
+    "selectivity_score": -2.275588,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Lignoceric acid methyl ester",
+    "area_percent": 0.07,
+    "selectivity_score": -0.002059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  }
+]

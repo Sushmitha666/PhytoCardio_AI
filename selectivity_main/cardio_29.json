@@ -1,0 +1,51 @@
+[
+  {
+    "compound_name": "Acetamide,N,N’- carbonylbis",
+    "area_percent": 65.98,
+    "selectivity_score": 1.940588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Methyl-5-(1,2,2-tri methyl cyclopentyl) phenol",
+    "area_percent": 22.18,
+    "selectivity_score": 0.652353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Bromododecane",
+    "area_percent": 36.89,
+    "selectivity_score": 1.085,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Hexadecanoic acid, methyl ester",
+    "area_percent": 47.19,
+    "selectivity_score": 0.01635,
+    "cardio_plant_count": 7,
+    "noncardio_plant_count": 9
+  },
+  {
+    "compound_name": "6-Vinyl-7-methoxy-2,2-dimethyl chromene",
+    "area_percent": 48.08,
+    "selectivity_score": 1.414118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Hexose (5TMS)",
+    "area_percent": 98.04,
+    "selectivity_score": 2.883529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "4-Hydroxyl-6-(4-methoxyl phenyl)-2-pyranone",
+    "area_percent": 92.12,
+    "selectivity_score": 2.709412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

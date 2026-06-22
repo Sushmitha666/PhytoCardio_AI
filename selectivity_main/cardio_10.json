@@ -1,0 +1,289 @@
+[
+  {
+    "compound_name": "Phenol",
+    "area_percent": 3.0,
+    "selectivity_score": 0.252853,
+    "cardio_plant_count": 4,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Hydroxy-gamma butyrolactone",
+    "area_percent": 1.43,
+    "selectivity_score": 0.042059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Furan, 2-butyltetrahydro-",
+    "area_percent": 1.36,
+    "selectivity_score": 0.04,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Cyclopropanemethanol, alpha-butyl",
+    "area_percent": 0.69,
+    "selectivity_score": 0.020294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Phenol, 2-methoxy-",
+    "area_percent": 0.44,
+    "selectivity_score": 0.012941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "5-Methyl-1R,3-trans cyclohexanediol",
+    "area_percent": 0.25,
+    "selectivity_score": 0.007353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "4-Vinylphenol",
+    "area_percent": 0.69,
+    "selectivity_score": 0.020294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Oxabicyclo[2.2.2]octan-6-ol, 1,3,3-trimethyl-",
+    "area_percent": 0.59,
+    "selectivity_score": 0.017353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methane, tris(methylthio)-",
+    "area_percent": 1.07,
+    "selectivity_score": 0.031471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Hydroxymethyl-2-methylbrendane",
+    "area_percent": 0.69,
+    "selectivity_score": 0.020294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "9-Decyn-1-ol",
+    "area_percent": 1.0,
+    "selectivity_score": 0.029412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Anethole",
+    "area_percent": 17.84,
+    "selectivity_score": 0.481176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cyclohexane, 2-ethenyl-1,1-dimethyl-3-methylene-",
+    "area_percent": 0.95,
+    "selectivity_score": 0.027941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Phenol, 5-ethenyl-2-methoxy-",
+    "area_percent": 1.45,
+    "selectivity_score": 0.062647,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2,5-Dimethylcyclohexanol",
+    "area_percent": 0.46,
+    "selectivity_score": 0.013529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1,2-Cyclohexanediol, 1-methyl-4-(1-methylethenyl)-",
+    "area_percent": 0.38,
+    "selectivity_score": 0.011176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Bicyclo(3.1.1)heptane-2,3-diol, 2,6,6-trimethyl-",
+    "area_percent": 0.37,
+    "selectivity_score": 0.010882,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Benzene, 1-methoxy-4-(1-methylpropyl)-",
+    "area_percent": 1.15,
+    "selectivity_score": 0.033824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3(2H)-Furanone, 4-methoxy-2,5-dimethyl-",
+    "area_percent": 1.37,
+    "selectivity_score": 0.040294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Propanone, 1-(4-methoxyphenyl)-",
+    "area_percent": 17.32,
+    "selectivity_score": 0.509412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1,3,3-Trimethyl-2-oxabicyclo[2.2.2]octane-6,7-endo,endo-diol",
+    "area_percent": 0.66,
+    "selectivity_score": 0.019412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "4-Hydroxybutylacrylate, TMS",
+    "area_percent": 0.24,
+    "selectivity_score": 0.007059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Epoxy-linalooloxide",
+    "area_percent": 0.76,
+    "selectivity_score": 0.022353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2,4,6-Heptanetrione",
+    "area_percent": 0.64,
+    "selectivity_score": 0.018824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-Propanone, 1-(3-methoxyphenyl)-",
+    "area_percent": 0.09,
+    "selectivity_score": 0.002647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "S-(p-Methoxybenzoyl)thiohydroxylamine",
+    "area_percent": 1.23,
+    "selectivity_score": 0.036176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2,4-Di-tert-butylphenol",
+    "area_percent": 1.01,
+    "selectivity_score": 0.156471,
+    "cardio_plant_count": 5,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Silane, ethoxydimethylphenyl-",
+    "area_percent": 16.6,
+    "selectivity_score": 0.488235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "para-Anisaldehyde diethyl acetal",
+    "area_percent": 12.69,
+    "selectivity_score": 0.373235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Dodecenal, (E)-",
+    "area_percent": 0.58,
+    "selectivity_score": 0.017059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1,3-Benzodioxole, 4,5-dimethoxy-6-(2-propenyl)-",
+    "area_percent": 0.23,
+    "selectivity_score": 0.006765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1-Hydroxy-1-(4-methoxyphenyl)propane-2-one",
+    "area_percent": 4.78,
+    "selectivity_score": 0.140588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Neophytadiene",
+    "area_percent": 0.5,
+    "selectivity_score": -0.308785,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "Dibutylphthalate",
+    "area_percent": 0.21,
+    "selectivity_score": -0.009118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Hexadecanoic acid, ethyl ester",
+    "area_percent": 0.49,
+    "selectivity_score": 0.400362,
+    "cardio_plant_count": 5,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "9-Octadecenoic acid (Z)-, methyl ester",
+    "area_percent": 0.43,
+    "selectivity_score": 0.043529,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2-Chloroethyl linoleate",
+    "area_percent": 0.41,
+    "selectivity_score": 0.012059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Ethyl oleate",
+    "area_percent": 3.3,
+    "selectivity_score": 0.097941,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "(2R,3S,5S,6R)-2,5-bis(4-Methoxyphenyl)-3,6-dimethyl-1,4-dioxane-rel",
+    "area_percent": 0.36,
+    "selectivity_score": 0.010588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "9-Octadecenamide (Z)-",
+    "area_percent": 1.68,
+    "selectivity_score": 0.049412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Silane, ethyldimethylphenyl-",
+    "area_percent": 0.45,
+    "selectivity_score": 0.013235,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

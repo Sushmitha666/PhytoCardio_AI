@@ -1,0 +1,370 @@
+{
+  "cardio_1": {
+    "plant_number": "cardio_1",
+    "plant_name": "allium_sativum",
+    "label": "cardio",
+    "summary": "This study investigated the cardioprotective effects of a hydroalcoholic Allium sativum extract on isolated mouse heart specimens exposed to E. coli lipopolysaccharide (LPS). The extract was found to inhibit LPS-induced inflammation and oxidative stress pathways. The study suggests that garlic may have cardioprotective effects. The findings showed that the extract significantly inhibited prostaglandin (PG) E2 and 8-iso-PGF2\u03b1 levels, as well as mRNA levels of cyclooxygenase (COX)-2, interleukin (IL)-6, and nuclear factor-kB (NF-kB).",
+    "cardio_reasoning": "This is cardioprotective because the extract inhibited LPS-induced inflammation and oxidative stress pathways, which are associated with cardiovascular disease. The inhibition of prostaglandin (PG) E2 and 8-iso-PGF2\u03b1 levels, as well as mRNA levels of cyclooxygenase (COX)-2, interleukin (IL)-6, and nuclear factor-kB (NF-kB), suggests a reduction in inflammation and oxidative stress, which are key factors in cardiovascular disease.",
+    "cardiac_model": "Isolated mouse heart specimens exposed to E. coli lipopolysaccharide (LPS)",
+    "mechanism": "Antioxidant and anti-inflammatory activities via inhibition of cyclooxygenase (COX)-2, interleukin (IL)-6, and nuclear factor-kB (NF-kB)",
+    "key_compounds": [
+      "polyphenols",
+      "flavonoids",
+      "sulfur-containing compounds"
+    ],
+    "evidence_strength": "STRONG",
+    "cardiac_endpoints": "mRNA levels of cyclooxygenase (COX)-2, interleukin (IL)-6, and nuclear factor-kB (NF-kB), prostaglandin (PG) E2 and 8-iso-PGF2\u03b1 levels"
+  },
+  "cardio_2": {
+    "plant_number": "cardio_2",
+    "plant_name": "cucumis_callosus",
+    "label": "cardio",
+    "summary": "This study investigated the cardioprotective potential of Cucumis Callosus against doxorubicin-induced cardiotoxicity in rats. The ethanolic extract of Cucumis Callosus was found to have antioxidant activity and prevent changes in biochemical parameters and antioxidants in the heart. The study identified 32 compounds in the extract, including flavonoids, alkaloids, and steroids. The results suggest that Cucumis Callosus may be useful in traditional medicine for treating heart diseases.",
+    "cardio_reasoning": "This is cardioprotective because the study found that the ethanolic extract of Cucumis Callosus prevented changes in biochemical parameters and antioxidants in the heart, including increased lipid peroxide levels, decreased levels of high-density lipoprotein (HDL), and increased levels of low-density lipoprotein (LDL). The extract also increased the levels of superoxide dismutase (SOD), catalase (CAT), and reduced glutathione (GSH), which are endogenous antioxidant defenses.",
+    "cardiac_model": "Doxorubicin-induced cardiotoxicity in rats",
+    "mechanism": "Antioxidant via SOD/MDA pathway, as well as prevention of lipid peroxidation and changes in lipid profiles",
+    "key_compounds": [
+      "flavonoids",
+      "alkaloids",
+      "steroids"
+    ],
+    "evidence_strength": "STRONG",
+    "cardiac_endpoints": "CK-MB/troponin/LDH/SOD/MDA measured"
+  },
+  "cardio_3": {
+    "plant_number": "cardio_3",
+    "plant_name": "ficus_religiosa",
+    "label": "cardio",
+    "summary": "This study investigated the antiplatelet and thrombolytic activity of bioactive fractions from the new-fangled stem buds of Ficus religiosa L. using ex vivo mode. The results showed that the methanol fraction (MFFR) had significant antiplatelet activity, with a delay in clot formation. The study also identified potential marker compounds for antiplatelet and antioxidant activity using GC-MS. The findings suggest that Ficus religiosa may be beneficial in the treatment of atherothrombotic diseases.",
+    "cardio_reasoning": "This study suggests that Ficus religiosa is cardioprotective due to its antiplatelet and thrombolytic activity, which can help prevent atherothrombotic diseases. The significant delay in clot formation and the identification of potential marker compounds support this conclusion.",
+    "cardiac_model": "Ex vivo model",
+    "mechanism": "Antioxidant via free radical scavenging activity, and antiplatelet activity via inhibition of platelet aggregation",
+    "key_compounds": [
+      "salicylate derivatives aromatic compounds",
+      "benzamides derivatives",
+      "salicylic acid"
+    ],
+    "evidence_strength": "MODERATE",
+    "cardiac_endpoints": "None"
+  },
+  "cardio_4": {
+    "plant_number": "cardio_4",
+    "plant_name": "foeniculum_vulgare",
+    "label": "cardio",
+    "summary": "This study investigated the cardioprotective effects of Foeniculum vulgare Mill. seed ethanol extract (FVSE) and its prominent component, anethole, on hypoxia/reoxygenation injury in H9C2 heart myoblast cells. The results showed that FVSE and anethole suppressed ROS generation, DNA double-strand break damage, nuclear condensation, and mitochondrial membrane potential dissipation. These findings highlight the therapeutic potential of FVSE and anethole in treating cardiovascular diseases.",
+    "cardio_reasoning": "This is cardioprotective because FVSE and anethole suppressed ROS generation, DNA double-strand break damage, nuclear condensation, and mitochondrial membrane potential dissipation, which are indicators of cellular damage and hypoxia/reoxygenation injury.",
+    "cardiac_model": "H9C2 heart myoblast cells hypoxia/reoxygenation injury model",
+    "mechanism": "Antioxidant via suppression of ROS generation and protection of mitochondrial membrane potential",
+    "key_compounds": [
+      "anethole",
+      "1-(4-methoxyphenyl)-2-propanone",
+      "ethoxydimethylphenylsilane",
+      "para-anisaldehyde diethyl acetal"
+    ],
+    "evidence_strength": "STRONG",
+    "cardiac_endpoints": "ROS generation, DNA double-strand break damage, nuclear condensation, mitochondrial membrane potential dissipation"
+  },
+  "cardio_5": {
+    "plant_number": "cardio_5",
+    "plant_name": "irvingia_gabonensis",
+    "label": "cardio",
+    "summary": "This study investigated the cardioprotective effects of Irvingia gabonensis seed extract (IGESE) against doxorubicin-mediated cardiotoxicity in Wistar rats. The results showed that IGESE significantly attenuated increases in serum cardiac enzyme markers, prevented alterations in serum lipid profile, and improved cardiovascular disease risk indices. The study also identified 56 major secondary metabolites in IGESE, including \u03b3-sitosterol, Phytol, and squalene. Overall, the findings suggest that IGESE may be a promising prophylactic cardioprotective agent.",
+    "cardio_reasoning": "This is cardioprotective because IGESE significantly attenuated increases in serum cardiac enzyme markers (cTnI and LDH) and prevented alterations in serum lipid profile, indicating a reduction in cardiotoxicity.",
+    "cardiac_model": "Doxorubicin-mediated cardiotoxicity in Wistar rats",
+    "mechanism": "Antioxidant and free radical scavenging mechanisms, as evidenced by the prevention of significant alterations in tissue activities and levels of oxidative stress markers (SOD, CAT, GST, and GSH) and the improvement of cardiovascular disease risk indices.",
+    "key_compounds": [
+      "\u03b3-sitosterol",
+      "Phytol",
+      "squalene"
+    ],
+    "evidence_strength": "STRONG",
+    "cardiac_endpoints": "CK-MB/troponin/LDH/SOD/MDA measured"
+  },
+  "cardio_6": {
+    "plant_number": "cardio_6",
+    "plant_name": "lespedeza_cuneata",
+    "label": "cardio",
+    "summary": "This study investigated the antiplatelet and antithrombotic properties of Lespedeza cuneata extract, which was found to inhibit platelet aggregation and integrin \u03b1IIb\u03b23-mediated signaling, and exhibited cardioprotective effects in an in vivo murine thrombosis model. The results suggest that L. cuneata can be considered a potential herbal medicine for cardiovascular diseases. The study demonstrated that L. cuneata prevented side effects of synthetic drugs and improved coronary artery blood flow and animal survival.",
+    "cardio_reasoning": "This IS cardioprotective because L. cuneata inhibited platelet aggregation, integrin \u03b1IIb\u03b23-mediated signaling, and prevented side effects of synthetic drugs, which are all indicators of cardioprotective effects.",
+    "cardiac_model": "FeCl3-induced murine thrombus model",
+    "mechanism": "Pharmacological inhibition of Integrin \u03b1IIb\u03b23, MAPK, and PI3K/AKT pathways",
+    "key_compounds": [
+      "short-chain fatty acids"
+    ],
+    "evidence_strength": "STRONG",
+    "cardiac_endpoints": "Bleeding time, coronary artery blood flow, animal survival"
+  },
+  "cardio_7": {
+    "plant_number": "cardio_7",
+    "plant_name": "nigella_sativa",
+    "label": "cardio",
+    "summary": "This study investigated the cardioprotective effects of Nigella sativa oil (NSO) and Vitis vinifera seed oil (GSO) in an experimental model of isoproterenol-induced acute myocardial ischemia in rats. The results showed that both oils reduced ventricular conduction, prevented cardiotoxic effects, and reduced pro-inflammatory cytokines and CK-MB levels. The study suggests that NSO and GSO have anti-inflammatory and cardioprotective effects.",
+    "cardio_reasoning": "This is cardioprotective because both NSO and GSO significantly reduced ventricular conduction, prevented cardiotoxic effects, and reduced pro-inflammatory cytokines and CK-MB levels, indicating a protective effect on the heart.",
+    "cardiac_model": "Isoproterenol-induced cardiotoxicity in rats",
+    "mechanism": "Antioxidant and anti-inflammatory effects, possibly via reduction of oxygen-derived free radicals and alteration of the extracellular matrix",
+    "key_compounds": [
+      "catechin",
+      "phenolic acids",
+      "flavonoids",
+      "thymol derivatives"
+    ],
+    "evidence_strength": "STRONG",
+    "cardiac_endpoints": "CK-MB, pro-inflammatory cytokines, ventricular conduction, ECG"
+  },
+  "cardio_8": {
+    "plant_number": "cardio_8",
+    "plant_name": "ocimum_gratissimum",
+    "label": "cardio",
+    "summary": "This study investigated the cardioprotective potential of Ocimum gratissimum Linn. leaf extract and its fractions against trastuzumab-induced cardiotoxicity in Wistar rats. The results showed that oral pretreatments with the extract and fractions effectively ameliorated and restored nearly normal levels of cardiac troponin I and antioxidant profile. The study also identified thymol as a key compound in the extract.",
+    "cardio_reasoning": "This is cardioprotective because the study showed that the Ocimum gratissimum Linn. leaf extract and its fractions inhibited trastuzumab-induced activation of caspases-3 and \u22129, and upregulated BCL-2 expression, indicating a reduction in apoptosis and oxidative stress.",
+    "cardiac_model": "Trastuzumab-induced cardiotoxicity in Wistar rats",
+    "mechanism": "Anti-apoptotic and antioxidant mechanisms via inhibition of caspases-3 and \u22129, and upregulation of BCL-2 expression",
+    "key_compounds": [
+      "thymol"
+    ],
+    "evidence_strength": "STRONG",
+    "cardiac_endpoints": "CK-MB/troponin measured"
+  },
+  "cardio_9": {
+    "plant_number": "cardio_9",
+    "plant_name": "tamarindus_indica",
+    "label": "cardio",
+    "summary": "This study investigated the antihypertensive effects of tamarind products, specifically comparing the effects of sour and sweet tamarind extracts on cholesterol-induced hypertensive albino rat models. The results showed that the phenolic-enriched ripened sour tamarind extract had a more significant antihypertensive effect than the sweet one. The study used molecular docking, multitarget interactions, and dynamic simulation assays to analyze the effects of tamarind biometabolites on target receptors. The findings suggest that ripened sour tamarind extract may be a prospective antihypertensive nutraceutical or supplement target.",
+    "cardio_reasoning": "This study is cardioprotective because it shows that tamarind extracts can reduce hypertension and related risk factors, such as lipid profiles and liver enzymes, in cholesterol-induced hypertensive albino rat models. The study specifically highlights the role of \u03a5-sitosterol in interacting with the guanylate cyclase receptor to reduce hypertension.",
+    "cardiac_model": "Cholesterol-induced hypertensive albino rat models",
+    "mechanism": "The study suggests that the antihypertensive effects of tamarind extracts may be mediated through the interaction of \u03a5-sitosterol with the guanylate cyclase receptor, which is involved in the regulation of blood pressure.",
+    "key_compounds": [
+      "\u03a5-sitosterol"
+    ],
+    "evidence_strength": "STRONG",
+    "cardiac_endpoints": "CK-MB/troponin/LDH/SOD/MDA/ECG measured"
+  },
+  "cardio_10": {
+    "plant_number": "cardio_10",
+    "plant_name": "thymus_linearis",
+    "label": "cardio",
+    "summary": "This study evaluated the cardioprotective effects of Thymus linearis extract against ischemic myocardial injury in rats. The extract was found to have significant preventive effects in reducing cardiac injury induced by isoproterenol and doxorubicin. The study used a combination of in vivo and in silico approaches to assess the cardioprotective activity of the extract. The results suggest that Thymus linearis extract may be a potential therapeutic agent for the treatment of myocardial infarction.",
+    "cardio_reasoning": "This is cardioprotective because the study found significant preventive effects in reducing cardiac injury induced by isoproterenol and doxorubicin, as evidenced by reduced levels of LDH, CPK, and AST, and increased levels of SOD and decreased MDA. The extract also showed antioxidant activity via the SOD/MDA pathway.",
+    "cardiac_model": "Isoproterenol-induced cardiotoxicity in rats and doxorubicin-induced cardiotoxicity in rats",
+    "mechanism": "Antioxidant via SOD/MDA pathway, and potential interaction with NF-\u03baB, COX2, and MCL",
+    "key_compounds": [
+      "\u03b3-cadinene",
+      "\u03b2-bisabolene",
+      "\u03b2-caryophyllene"
+    ],
+    "evidence_strength": "STRONG",
+    "cardiac_endpoints": "LDH, CPK, AST, SOD, MDA, H&E staining"
+  },
+  "cardio_11": {
+    "plant_number": "cardio_11",
+    "plant_name": "zanthoxylum_acanthopodium",
+    "label": "cardio",
+    "summary": "This study investigated the cardioprotective effects of Andaliman (Zanthoxylum acanthopodium DC.) fruit extract on doxorubicin-induced cardiotoxicity in rats. The results showed that the extract increased SOD levels, decreased BNP and cTnT levels, and repaired heart tissue damage. The extract's cardioprotective effects were comparable to quercetin administration. The study suggests that Andaliman fruit extract has potential as a cardioprotective agent.",
+    "cardio_reasoning": "This is cardioprotective because the extract increased SOD levels, decreased BNP and cTnT levels, and repaired heart tissue damage, indicating antioxidant properties and reduced oxidative stress.",
+    "cardiac_model": "Doxorubicin-induced cardiotoxicity in rats",
+    "mechanism": "Antioxidant via SOD/MDA pathway, inhibiting oxidative stress and free radicals",
+    "key_compounds": [
+      "flavonoids",
+      "terpene alkaloids",
+      "benzophenthridine alkaloids"
+    ],
+    "evidence_strength": "MODERATE",
+    "cardiac_endpoints": "SOD, BNP, cTnT, histopathology"
+  },
+  "noncardio_1": {
+    "plant_number": "noncardio_1",
+    "plant_name": "ageratum_conyzoides",
+    "label": "noncardio",
+    "summary": "This study used GC-MS analysis to identify 71 bioactive compounds in the chloroform extract of Ageratum conyzoides, a plant traditionally used in Nigeria for various medicinal purposes. The major compounds present include 9,12-Octadecadienoic acid, cis-4-Acetoxy-trans-1-(m-methoxyphenyl)cyclohexanecarbonitrile, and Octadecanoic acid. These compounds are considered biologically and pharmacologically important.",
+    "cardio_reasoning": "This study does not provide evidence for cardioprotective effects of Ageratum conyzoides, as it does not mention any cardiovascular-related endpoints or mechanisms.",
+    "cardiac_model": "None",
+    "mechanism": "None",
+    "key_compounds": [
+      "9,12-Octadecadienoic acid",
+      "cis-4-Acetoxy-trans-1-(m-methoxyphenyl)cyclohexanecarbonitrile",
+      "Octadecanoic acid"
+    ],
+    "evidence_strength": "NONE",
+    "cardiac_endpoints": "None"
+  },
+  "noncardio_2": {
+    "plant_number": "noncardio_2",
+    "plant_name": "cajanus_cajan",
+    "label": "noncardio",
+    "summary": "This study characterizes the phytochemical profile and antioxidant activity of Cajanus cajan leaf extracts, identifying 35 bioactive compounds, including lupeol, lupenone, squalene, tocopherol, and \u03b2-amyrin, which may have pharmaceutical, nutraceutical, and agro-industrial potential.",
+    "cardio_reasoning": "This study is NOT cardioprotective because it does not investigate cardiovascular effects, but rather focuses on the antioxidant activity and bioactive compounds of Cajanus cajan leaf extracts.",
+    "cardiac_model": "None",
+    "mechanism": "Antioxidant activity via inhibition of 2,2'-azino-bis(3-ethylbenzothiazoline-6-sulfonic acid) radical cation (ABTS+) and 2,2-diphenyl-1-picrylhydrazyl (DPPH) radical scavenging activity.",
+    "key_compounds": [
+      "lupeol",
+      "lupenone",
+      "squalene",
+      "tocopherol",
+      "\u03b2-amyrin"
+    ],
+    "evidence_strength": "NONE",
+    "cardiac_endpoints": "None"
+  },
+  "noncardio_3": {
+    "plant_number": "noncardio_3",
+    "plant_name": "citrullus_colocynthis",
+    "label": "noncardio",
+    "summary": "This study investigates the therapeutic effects of an ethanolic polyherbal extract from Citrullus colocynthis, Curcuma longa, and Myristica fragrans on diabetic neuropathy. The extract contains 39 bioactive compounds, three of which show binding affinity with aldose reductase. The study suggests that this combination of herbal therapy and advanced computational/analytical techniques could be leading towards innovative therapies against diabetic neuropathy. Further studies in vivo are required to confirm the efficacy, safety, and pharmacokinetics of the PHE.",
+    "cardio_reasoning": "This study is NOT cardioprotective because it focuses on diabetic neuropathy, a complication of diabetes, and does not investigate cardiovascular effects. The classification of Citrullus colocynthis as NONCARDIO supports this reasoning.",
+    "cardiac_model": "None",
+    "mechanism": "The study suggests that the bioactive compounds in the extract may exert their effects by targeting the aldose reductase enzyme, which is involved in diabetic neuropathy pathophysiology.",
+    "key_compounds": [
+      "4-isopropyl-1,6-dimethyl-1,2,3,4-tetrahydronaphthalene",
+      "(1S,2R)-2-(4-allyl-2,6-dimethoxyphenoxy)-1-(3,4,5-trimethoxyphenyl)-1-propanol",
+      "(S)-5-Allyl-2-((1-(3,4-dimethoxyphenyl)propan-2-yl)oxy)-1,3-dimethoxybenzene"
+    ],
+    "evidence_strength": "WEAK",
+    "cardiac_endpoints": "None"
+  },
+  "noncardio_4": {
+    "plant_number": "noncardio_4",
+    "plant_name": "cymbopogon_citratus",
+    "label": "noncardio",
+    "summary": "This study investigated the phytochemical profiling, antioxidant, and antibacterial activities of Cymbopogon citratus and Azadirachta indica. The results showed that C. citratus ethanolic extract had the highest antioxidant potential and exhibited synergistic inhibition of bacteria. The plant extracts were found to be safe for medicinal use with no toxic hemolytic effects.",
+    "cardio_reasoning": "This IS NOT cardioprotective because there is no mention of any cardiac-related activity or endpoints in the study.",
+    "cardiac_model": "None",
+    "mechanism": "Antioxidant via DDPH method, but no specific biological mechanisms related to cardiac protection are mentioned.",
+    "key_compounds": [
+      "caffeic acid",
+      "synapic acid",
+      "benzoic acid"
+    ],
+    "evidence_strength": "NONE",
+    "cardiac_endpoints": "None"
+  },
+  "noncardio_5": {
+    "plant_number": "noncardio_5",
+    "plant_name": "digitalis_purpurea",
+    "label": "noncardio",
+    "summary": "This study used in vitro culture techniques to analyze the biochemical attributes and metabolomic profiles of Digitalis purpurea L. The results showed that in vitro grown callus and leaf tissues had higher antioxidant activities and contained bioactive compounds such as 20, 22-dihydrodigoxigenin, digoxigenin monodigitoxoside, and others. The study suggests that in vitro culture of D. purpurea could be used for novel drug discovery. The metabolomic analysis revealed variation in phytochemical composition in field- and laboratory grown tissues.",
+    "cardio_reasoning": "This study is NOT cardioprotective because Digitalis purpurea L. is classified as NONCARDIO and the paper does not provide any evidence of cardioprotective effects. In fact, the plant is known for its toxic cardiac glycosides, which can be cardiotoxic.",
+    "cardiac_model": "None",
+    "mechanism": "The study shows antioxidant activities via SOD/POD pathway, but this is not directly related to cardioprotection.",
+    "key_compounds": [
+      "20, 22-dihydrodigoxigenin",
+      "digoxigenin monodigitoxoside",
+      "apigenin"
+    ],
+    "evidence_strength": "NONE",
+    "cardiac_endpoints": "None"
+  },
+  "noncardio_6": {
+    "plant_number": "noncardio_6",
+    "plant_name": "juniperus_phoenicea",
+    "label": "noncardio",
+    "summary": "This study investigates the chemical composition of Juniperus phoenicea leaves and their biological activities, including antioxidant and a-amylase inhibitory effects. The hexane extract was analyzed by GC-MS, identifying 32 compounds, while the methanol extract was fractionated and analyzed by HPLC-MS. The most active fraction, Fr 2, exhibited strong DPPH radical-scavenging and a-amylase inhibitory activities. Amentoflavone, a compound isolated from Fr 2, showed powerful antioxidant and a-amylase inhibition effects.",
+    "cardio_reasoning": "This study is NOT cardioprotective because it does not investigate any cardiac-related endpoints or mechanisms. The focus is on the antioxidant and a-amylase inhibitory activities of Juniperus phoenicea extracts, which may have indirect effects on cardiovascular health but are not directly related to cardioprotection.",
+    "cardiac_model": "None",
+    "mechanism": "Antioxidant activity via DPPH radical-scavenging and a-amylase inhibition via enzyme inhibition",
+    "key_compounds": [
+      "a-humulene",
+      "pentadecane",
+      "a-cubebene",
+      "amentoflavone"
+    ],
+    "evidence_strength": "WEAK",
+    "cardiac_endpoints": "None"
+  },
+  "noncardio_7": {
+    "plant_number": "noncardio_7",
+    "plant_name": "lagerstroemia_thorelli",
+    "label": "noncardio",
+    "summary": "This study investigated the antioxidant, antidiabetic, and cytotoxic activities of Lagerstroemia thorelli. The results showed strong antioxidant, strong antidiabetic, and moderate cytotoxic activities. The plant extract was found to contain various bioactive compounds, including flavonoids, phenols, and tannins. These compounds have potential therapeutic applications in treating diseases like diabetes and free radical-induced conditions.",
+    "cardio_reasoning": "This study is NOT cardioprotective because there is no evidence of cardiac-related activity or endpoints measured. The study focused on antioxidant, antidiabetic, and cytotoxic activities, with no mention of cardioprotective effects.",
+    "cardiac_model": "None",
+    "mechanism": "Antioxidant via neutralizing ROS due to flavonoids, tannins, and phenolic acids.",
+    "key_compounds": [
+      "cis-11-eicosenamide",
+      "beta-D-glucopyranoside",
+      "gamma-sitosterol"
+    ],
+    "evidence_strength": "NONE",
+    "cardiac_endpoints": "None"
+  },
+  "noncardio_8": {
+    "plant_number": "noncardio_8",
+    "plant_name": "octhochloa_compressa",
+    "label": "noncardio",
+    "summary": "This study evaluated the antioxidant properties of Octhochloa compressa, a medicinal plant, and its interaction with NADPH oxidase. The methanol extract showed the highest scavenging potential and contained 43 major bioactive compounds. Molecular docking and simulations revealed stable interactions between the selected metabolites and NADPH oxidase. The results suggest that O. compressa is a rich source of antioxidants capable of interacting with NADPH oxidase.",
+    "cardio_reasoning": "This study is NOT cardioprotective because it does not mention any cardiovascular-related effects or endpoints, and the focus is on the antioxidant properties of O. compressa and its interaction with NADPH oxidase.",
+    "cardiac_model": "None",
+    "mechanism": "Antioxidant via scavenging reactive oxygen species (ROS) and modulating NADPH oxidase activity",
+    "key_compounds": [
+      "lignan",
+      "oxindole",
+      "apigenin",
+      "anthocyanin"
+    ],
+    "evidence_strength": "NONE",
+    "cardiac_endpoints": "None"
+  },
+  "noncardio_9": {
+    "plant_number": "noncardio_9",
+    "plant_name": "peperomia_pellucida",
+    "label": "noncardio",
+    "summary": "This study used GC-MS analysis to identify bioactive components in Peperomia pellucida, a medicinal plant used to treat various diseases. The study found 32 compounds, with Apiol being the major component. The plant is classified as NONCARDIO, indicating it is not cardioprotective.",
+    "cardio_reasoning": "The plant is classified as NONCARDIO, indicating it is not cardioprotective. There is no evidence in this study to suggest cardioprotective effects.",
+    "cardiac_model": "None",
+    "mechanism": "None",
+    "key_compounds": [
+      "Apiol",
+      "(3-Methoxy-nitrophenyl) acetic acid, methyl ester",
+      "Phytol"
+    ],
+    "evidence_strength": "NONE",
+    "cardiac_endpoints": "None"
+  },
+  "noncardio_10": {
+    "plant_number": "noncardio_10",
+    "plant_name": "rostellularia_diffusa",
+    "label": "noncardio",
+    "summary": "This study analyzed the phytochemical constituents of Rostellularia diffusa using GC-MS and identified 40 compounds, including 16-Hentriacontanone, Hexadecanoic acid, and Stigmast-5-en-3-ol. The study aimed to provide scientific information for developing potential phyto medicines. The results suggest that Rostellularia diffusa may have anti-stress activity. However, the study did not investigate its cardioprotective effects.",
+    "cardio_reasoning": "This study is NOT cardioprotective because it did not investigate its cardioprotective effects, and the classification as NONCARDIO is mentioned in the paper.",
+    "cardiac_model": "None",
+    "mechanism": "None",
+    "key_compounds": [
+      "16-Hentriacontanone",
+      "Hexadecanoic acid",
+      "Stigmast-5-en-3-ol"
+    ],
+    "evidence_strength": "NONE",
+    "cardiac_endpoints": "None"
+  },
+  "noncardio_11": {
+    "plant_number": "noncardio_11",
+    "plant_name": "taraxacum_officinale",
+    "label": "noncardio",
+    "summary": "This study investigated the antioxidant and antiproliferative effects of Taraxacum officinale essential oil in vitro and in vivo. The results showed significant antioxidant and antiproliferative effects in a dose-dependent manner. The essential oil protected mice's liver and kidneys from acetaminophen-induced oxidative stress and demonstrated low scavenging activity against DPPH and modest reducing power. The growth of HeLa cells was reduced by the essential oil with an inhibition rate of 83.58% at 95 \u00b5g/mL.",
+    "cardio_reasoning": "This study is NOT cardioprotective because it does not investigate any cardiac-related endpoints or mechanisms, and the focus is on antioxidant and antiproliferative effects.",
+    "cardiac_model": "None",
+    "mechanism": "Antioxidant via enhancement of antioxidant enzymes (catalase, superoxide dismutase, and glutathione) and lowering malondialdehyde levels.",
+    "key_compounds": [
+      "germacrene D",
+      "\u03b2-selinene",
+      "\u03b1-pinene"
+    ],
+    "evidence_strength": "MODERATE",
+    "cardiac_endpoints": "None"
+  },
+  "noncardio_12": {
+    "plant_number": "noncardio_12",
+    "plant_name": "ziziphus_nummularia",
+    "label": "noncardio",
+    "summary": "This study analyzed the phytoconstituents of Ziziphus nummularia leaves using GC-MS spectroscopy and identified 105 and 56 compounds in n-hexane and 70% ethanol extracts, respectively. Some of these compounds have medicinal properties such as antioxidant, anti-inflammatory, and antimicrobial activities. The study suggests that Ziziphus nummularia has potential for ethnomedicinal use. However, there is no direct evidence of cardioprotective effects.",
+    "cardio_reasoning": "This study is NOT cardioprotective because it does not provide any evidence of cardiac-related activity or endpoints. The identified compounds have various medicinal properties, but none of them are specifically related to cardioprotection.",
+    "cardiac_model": "None",
+    "mechanism": "None",
+    "key_compounds": [
+      "squalene",
+      "phytol",
+      "stigmasterol"
+    ],
+    "evidence_strength": "NONE",
+    "cardiac_endpoints": "None"
+  }
+}

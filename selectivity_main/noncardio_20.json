@@ -1,0 +1,142 @@
+[
+  {
+    "compound_name": "(1S,6R)-3,7,7 trimethylbicyclo [4.1.0]hept-3-en-5-one",
+    "area_percent": 0.8,
+    "selectivity_score": -0.023529,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Octadec-9-ene",
+    "area_percent": 1.06,
+    "selectivity_score": -0.031176,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Curcumene",
+    "area_percent": 0.51,
+    "selectivity_score": -0.015,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "p-Cymene",
+    "area_percent": 1.06,
+    "selectivity_score": 0.772059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "1-Hexadecene",
+    "area_percent": 0.75,
+    "selectivity_score": -0.149412,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "MyristicAcid",
+    "area_percent": 0.91,
+    "selectivity_score": -0.026765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "1-Octadecene",
+    "area_percent": 0.77,
+    "selectivity_score": -0.080588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Neophytadiene",
+    "area_percent": 6.15,
+    "selectivity_score": -0.308785,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 4
+  },
+  {
+    "compound_name": "6,10,14-Trimethyl-2 pentadecanone",
+    "area_percent": 1.89,
+    "selectivity_score": -0.055588,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Tricyclo[4.3.1.0(2,5)]decane",
+    "area_percent": 2.12,
+    "selectivity_score": -0.062353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "PalmiticAcid",
+    "area_percent": 31.25,
+    "selectivity_score": -0.919118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Ethylpalmitate",
+    "area_percent": 1.78,
+    "selectivity_score": -0.052353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Alloaromadendrene oxide-(1)",
+    "area_percent": 0.54,
+    "selectivity_score": -0.015882,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Phytol",
+    "area_percent": 1.68,
+    "selectivity_score": -0.654241,
+    "cardio_plant_count": 6,
+    "noncardio_plant_count": 9
+  },
+  {
+    "compound_name": "LinoleicAcid",
+    "area_percent": 13.28,
+    "selectivity_score": -0.390588,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "LinolenicAcid",
+    "area_percent": 20.64,
+    "selectivity_score": -0.607059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "StearicAcid",
+    "area_percent": 1.63,
+    "selectivity_score": -0.047941,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Octadecane",
+    "area_percent": 0.45,
+    "selectivity_score": 0.004706,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Nonadecane",
+    "area_percent": 0.85,
+    "selectivity_score": -0.055,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Phytylpalmitate",
+    "area_percent": 5.01,
+    "selectivity_score": -0.147353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  }
+]

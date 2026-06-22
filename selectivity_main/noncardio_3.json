@@ -1,0 +1,226 @@
+[
+  {
+    "compound_name": "β-Phellandrene",
+    "area_percent": 10.8,
+    "selectivity_score": -0.317647,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "α-Humulene",
+    "area_percent": 16.9,
+    "selectivity_score": -0.497059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Sabinene",
+    "area_percent": 0.1,
+    "selectivity_score": -0.075588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "β-Myrcene",
+    "area_percent": 0.1,
+    "selectivity_score": -0.006471,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "δ-3-Carene",
+    "area_percent": 5.8,
+    "selectivity_score": -0.197059,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "δ-Limonene",
+    "area_percent": 0.1,
+    "selectivity_score": -0.002941,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "α-Thujene",
+    "area_percent": 0.2,
+    "selectivity_score": 1.257941,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "trans-Verbenol",
+    "area_percent": 0.1,
+    "selectivity_score": -0.002941,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "β-Citronellol",
+    "area_percent": 0.1,
+    "selectivity_score": -0.002941,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Vetiverol",
+    "area_percent": 0.1,
+    "selectivity_score": -0.002941,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cyclohexene",
+    "area_percent": 1.5,
+    "selectivity_score": -0.012353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "β-Bourbonene",
+    "area_percent": 0.8,
+    "selectivity_score": -0.060294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Γ-Muurolene",
+    "area_percent": 0.5,
+    "selectivity_score": -0.014706,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "γ-Elemene",
+    "area_percent": 2.7,
+    "selectivity_score": -0.079412,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "β-Cadinene",
+    "area_percent": 4.9,
+    "selectivity_score": -0.144118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Germacrene D",
+    "area_percent": 0.5,
+    "selectivity_score": -0.014706,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "β-Selinene",
+    "area_percent": 1.2,
+    "selectivity_score": -0.035294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "β-Cubebene",
+    "area_percent": 1.5,
+    "selectivity_score": -0.044118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Cedreanol",
+    "area_percent": 1.2,
+    "selectivity_score": -0.035294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Epizonarene",
+    "area_percent": 1.8,
+    "selectivity_score": -0.069118,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Cadina-1,4-diene",
+    "area_percent": 0.4,
+    "selectivity_score": -0.011765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Elemol",
+    "area_percent": 0.3,
+    "selectivity_score": -0.172353,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Germacrene B",
+    "area_percent": 0.2,
+    "selectivity_score": -0.005882,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "τ-Murolol",
+    "area_percent": 1.7,
+    "selectivity_score": -0.05,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "α-Cubebene",
+    "area_percent": 9.7,
+    "selectivity_score": -0.314706,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Hexadecanoic acid",
+    "area_percent": 0.2,
+    "selectivity_score": 0.010265,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Citronellyl acetate",
+    "area_percent": 0.4,
+    "selectivity_score": -0.011765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Benzenepropanoic acid",
+    "area_percent": 0.7,
+    "selectivity_score": 0.011471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "4-epi-Abietal",
+    "area_percent": 1.7,
+    "selectivity_score": -0.05,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Ferruginol",
+    "area_percent": 0.5,
+    "selectivity_score": -0.014706,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Pentadecane",
+    "area_percent": 10.2,
+    "selectivity_score": -0.3,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "4-epi-Palustric acid",
+    "area_percent": 3.6,
+    "selectivity_score": -0.105882,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "compound_name": "1,4,5-Trimethylimidazole",
+    "area_percent": 0.39,
+    "selectivity_score": 0.011471,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "N-Isobutylbicyclo[2.2.1]heptane-2 carboxamide",
+    "area_percent": 2.22,
+    "selectivity_score": 0.065294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3,5-Dihydroxy-6-methyl-2,3-dihydro-4H pyran-4-one",
+    "area_percent": 3.48,
+    "selectivity_score": 0.102353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "2,3-Dimethylfumaric acid",
+    "area_percent": 1.21,
+    "selectivity_score": 0.035588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "5-Hydroxymethylfurfural",
+    "area_percent": 37.31,
+    "selectivity_score": 1.201176,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Lauric acid",
+    "area_percent": 7.62,
+    "selectivity_score": 0.224118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "3-Deoxy-d-mannoic lactone",
+    "area_percent": 1.95,
+    "selectivity_score": 0.057353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Myristic acid",
+    "area_percent": 2.29,
+    "selectivity_score": 0.070588,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Palmitic acid, methyl ester",
+    "area_percent": 3.86,
+    "selectivity_score": 0.113529,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Palmitic acid",
+    "area_percent": 6.68,
+    "selectivity_score": -0.570294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "Stigmastan-3,5-diene",
+    "area_percent": 1.51,
+    "selectivity_score": 0.044412,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "9,12-Octadecenoic acid, methyl ester",
+    "area_percent": 1.25,
+    "selectivity_score": 0.036765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Elaidic acid, methyl ester",
+    "area_percent": 1.08,
+    "selectivity_score": 0.031765,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Methyl stearate",
+    "area_percent": 0.2,
+    "selectivity_score": -0.287647,
+    "cardio_plant_count": 4,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "cis-Vaccenic acid",
+    "area_percent": 9.14,
+    "selectivity_score": 0.321471,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Stearic acid",
+    "area_percent": 1.53,
+    "selectivity_score": -0.13,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 2
+  },
+  {
+    "compound_name": "5-Chlorostigmastan-3-yl acetate",
+    "area_percent": 2.38,
+    "selectivity_score": 0.07,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Vitamin E",
+    "area_percent": 4.27,
+    "selectivity_score": -0.047691,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 6
+  },
+  {
+    "compound_name": "9,19-Cycloergost-24(28)-en-3-ol, 4,14 dimethyl-, acetate, (3.β,4.α,5.α)-",
+    "area_percent": 0.25,
+    "selectivity_score": 0.007353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Palmitic acid .β-monoglyceride",
+    "area_percent": 0.36,
+    "selectivity_score": 0.010588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Cholestan-3.β-ol acetate",
+    "area_percent": 1.43,
+    "selectivity_score": 0.042059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "E,E,Z-1,3,12-Nonadecatriene-5,14-diol",
+    "area_percent": 0.59,
+    "selectivity_score": 0.056765,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Myristyl palmitate",
+    "area_percent": 1.57,
+    "selectivity_score": 0.046176,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "1,4-Epoxynaphthalene-1(2H)-methanol, 4,5,7-tris(1,1-dimethylethyl)-3,4-dihydro-",
+    "area_percent": 0.76,
+    "selectivity_score": 0.022353,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "β-Sitosterol",
+    "area_percent": 0.48,
+    "selectivity_score": -0.019118,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Erythrodiol",
+    "area_percent": 0.69,
+    "selectivity_score": 0.020294,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "Dihydro-.β-agarofuran",
+    "area_percent": 0.26,
+    "selectivity_score": 0.007647,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  },
+  {
+    "compound_name": "d-Norandrostane (5.α,14.α)",
+    "area_percent": 5.23,
+    "selectivity_score": 0.153824,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 0
+  }
+]

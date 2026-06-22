@@ -1,0 +1,682 @@
+[
+  {
+    "plant": "cardio_1",
+    "label": "Cardio",
+    "raw_cpi": 128.27544100000003,
+    "sel_area_pct": 67.445,
+    "pct_selective": 1.0,
+    "n_compounds": 34,
+    "n_selective": 34,
+    "sel_cpi_norm": 2.759963
+  },
+  {
+    "plant": "cardio_2",
+    "label": "Cardio",
+    "raw_cpi": 48.08842100000001,
+    "sel_area_pct": 52.1,
+    "pct_selective": 1.0,
+    "n_compounds": 37,
+    "n_selective": 37,
+    "sel_cpi_norm": 1.034666
+  },
+  {
+    "plant": "cardio_3",
+    "label": "Cardio",
+    "raw_cpi": 25.337233000000005,
+    "sel_area_pct": 55.995,
+    "pct_selective": 0.8125,
+    "n_compounds": 32,
+    "n_selective": 26,
+    "sel_cpi_norm": 0.545154
+  },
+  {
+    "plant": "cardio_4",
+    "label": "Cardio",
+    "raw_cpi": 14.7593008,
+    "sel_area_pct": 35.375,
+    "pct_selective": 0.8571,
+    "n_compounds": 14,
+    "n_selective": 12,
+    "sel_cpi_norm": 0.31756
+  },
+  {
+    "plant": "cardio_5",
+    "label": "Cardio",
+    "raw_cpi": 147.572697,
+    "sel_area_pct": 73.04,
+    "pct_selective": 1.0,
+    "n_compounds": 7,
+    "n_selective": 7,
+    "sel_cpi_norm": 3.175161
+  },
+  {
+    "plant": "cardio_6",
+    "label": "Cardio",
+    "raw_cpi": 13.090903032000002,
+    "sel_area_pct": 36.9618,
+    "pct_selective": 0.8393,
+    "n_compounds": 56,
+    "n_selective": 47,
+    "sel_cpi_norm": 0.281663
+  },
+  {
+    "plant": "cardio_7",
+    "label": "Cardio",
+    "raw_cpi": 70.30526360000002,
+    "sel_area_pct": 133.435,
+    "pct_selective": 0.9756,
+    "n_compounds": 82,
+    "n_selective": 80,
+    "sel_cpi_norm": 1.512682
+  },
+  {
+    "plant": "cardio_8",
+    "label": "Cardio",
+    "raw_cpi": 141.2115192,
+    "sel_area_pct": 69.065,
+    "pct_selective": 1.0,
+    "n_compounds": 47,
+    "n_selective": 47,
+    "sel_cpi_norm": 3.038294
+  },
+  {
+    "plant": "cardio_9",
+    "label": "Cardio",
+    "raw_cpi": 141.93743399999997,
+    "sel_area_pct": 69.895,
+    "pct_selective": 0.9706,
+    "n_compounds": 34,
+    "n_selective": 33,
+    "sel_cpi_norm": 3.053913
+  },
+  {
+    "plant": "cardio_10",
+    "label": "Cardio",
+    "raw_cpi": 89.32353119999998,
+    "sel_area_pct": 72.06,
+    "pct_selective": 1.0,
+    "n_compounds": 41,
+    "n_selective": 41,
+    "sel_cpi_norm": 1.921877
+  },
+  {
+    "plant": "cardio_11",
+    "label": "Cardio",
+    "raw_cpi": 36.551956200000006,
+    "sel_area_pct": 22.87,
+    "pct_selective": 0.85,
+    "n_compounds": 20,
+    "n_selective": 17,
+    "sel_cpi_norm": 0.786449
+  },
+  {
+    "plant": "cardio_12",
+    "label": "Cardio",
+    "raw_cpi": 30.316967400000003,
+    "sel_area_pct": 18.355,
+    "pct_selective": 1.0,
+    "n_compounds": 8,
+    "n_selective": 8,
+    "sel_cpi_norm": 0.652297
+  },
+  {
+    "plant": "cardio_13",
+    "label": "Cardio",
+    "raw_cpi": 304.10558340000006,
+    "sel_area_pct": 217.795,
+    "pct_selective": 0.8586,
+    "n_compounds": 99,
+    "n_selective": 85,
+    "sel_cpi_norm": 6.543109
+  },
+  {
+    "plant": "cardio_14",
+    "label": "Cardio",
+    "raw_cpi": 30.316967400000003,
+    "sel_area_pct": 18.355,
+    "pct_selective": 1.0,
+    "n_compounds": 8,
+    "n_selective": 8,
+    "sel_cpi_norm": 0.652297
+  },
+  {
+    "plant": "cardio_15",
+    "label": "Cardio",
+    "raw_cpi": 192.1819584,
+    "sel_area_pct": 80.155,
+    "pct_selective": 0.9643,
+    "n_compounds": 28,
+    "n_selective": 27,
+    "sel_cpi_norm": 4.13497
+  },
+  {
+    "plant": "cardio_16",
+    "label": "Cardio",
+    "raw_cpi": 234.16585320000004,
+    "sel_area_pct": 86.585,
+    "pct_selective": 0.8421,
+    "n_compounds": 19,
+    "n_selective": 16,
+    "sel_cpi_norm": 5.038292
+  },
+  {
+    "plant": "cardio_17",
+    "label": "Cardio",
+    "raw_cpi": 45.553228600000004,
+    "sel_area_pct": 54.54,
+    "pct_selective": 0.8889,
+    "n_compounds": 9,
+    "n_selective": 8,
+    "sel_cpi_norm": 0.980119
+  },
+  {
+    "plant": "cardio_18",
+    "label": "Cardio",
+    "raw_cpi": 21.747192000000002,
+    "sel_area_pct": 50.515,
+    "pct_selective": 0.9565,
+    "n_compounds": 23,
+    "n_selective": 22,
+    "sel_cpi_norm": 0.467911
+  },
+  {
+    "plant": "cardio_19",
+    "label": "Cardio",
+    "raw_cpi": 179.07190600000004,
+    "sel_area_pct": 82.115,
+    "pct_selective": 1.0,
+    "n_compounds": 9,
+    "n_selective": 9,
+    "sel_cpi_norm": 3.852895
+  },
+  {
+    "plant": "cardio_20",
+    "label": "Cardio",
+    "raw_cpi": 31.9445148,
+    "sel_area_pct": 50.545,
+    "pct_selective": 0.95,
+    "n_compounds": 20,
+    "n_selective": 19,
+    "sel_cpi_norm": 0.687315
+  },
+  {
+    "plant": "cardio_21",
+    "label": "Cardio",
+    "raw_cpi": 146.91057299599998,
+    "sel_area_pct": 75.7581,
+    "pct_selective": 1.0,
+    "n_compounds": 20,
+    "n_selective": 20,
+    "sel_cpi_norm": 3.160915
+  },
+  {
+    "plant": "cardio_22",
+    "label": "Cardio",
+    "raw_cpi": 55.89269639999999,
+    "sel_area_pct": 38.985,
+    "pct_selective": 1.0,
+    "n_compounds": 13,
+    "n_selective": 13,
+    "sel_cpi_norm": 1.202582
+  },
+  {
+    "plant": "cardio_23",
+    "label": "Cardio",
+    "raw_cpi": 0.001574982,
+    "sel_area_pct": 57.9242,
+    "pct_selective": 1.0,
+    "n_compounds": 12,
+    "n_selective": 12,
+    "sel_cpi_norm": 3.4e-05
+  },
+  {
+    "plant": "cardio_24",
+    "label": "Cardio",
+    "raw_cpi": 12.840759599999998,
+    "sel_area_pct": 44.71,
+    "pct_selective": 0.963,
+    "n_compounds": 27,
+    "n_selective": 26,
+    "sel_cpi_norm": 0.276281
+  },
+  {
+    "plant": "cardio_25",
+    "label": "Cardio",
+    "raw_cpi": 78.94592720800001,
+    "sel_area_pct": 54.9773,
+    "pct_selective": 0.9,
+    "n_compounds": 20,
+    "n_selective": 18,
+    "sel_cpi_norm": 1.698594
+  },
+  {
+    "plant": "cardio_26",
+    "label": "Cardio",
+    "raw_cpi": 85.93787540000001,
+    "sel_area_pct": 54.8,
+    "pct_selective": 0.8421,
+    "n_compounds": 57,
+    "n_selective": 48,
+    "sel_cpi_norm": 1.849032
+  },
+  {
+    "plant": "cardio_27",
+    "label": "Cardio",
+    "raw_cpi": 53.47568296000001,
+    "sel_area_pct": 51.575,
+    "pct_selective": 0.913,
+    "n_compounds": 23,
+    "n_selective": 21,
+    "sel_cpi_norm": 1.150578
+  },
+  {
+    "plant": "cardio_28",
+    "label": "Cardio",
+    "raw_cpi": 93.01864280000002,
+    "sel_area_pct": 66.81,
+    "pct_selective": 0.9375,
+    "n_compounds": 16,
+    "n_selective": 15,
+    "sel_cpi_norm": 2.001381
+  },
+  {
+    "plant": "cardio_29",
+    "label": "Cardio",
+    "raw_cpi": 0.0,
+    "sel_area_pct": 181.645,
+    "pct_selective": 0.8571,
+    "n_compounds": 7,
+    "n_selective": 6,
+    "sel_cpi_norm": 0.0
+  },
+  {
+    "plant": "cardio_30",
+    "label": "Cardio",
+    "raw_cpi": 464.7723288000001,
+    "sel_area_pct": 353.01,
+    "pct_selective": 1.0,
+    "n_compounds": 26,
+    "n_selective": 26,
+    "sel_cpi_norm": 10.0
+  },
+  {
+    "plant": "cardio_31",
+    "label": "Cardio",
+    "raw_cpi": 49.0252356,
+    "sel_area_pct": 58.855,
+    "pct_selective": 0.9574,
+    "n_compounds": 47,
+    "n_selective": 45,
+    "sel_cpi_norm": 1.054823
+  },
+  {
+    "plant": "cardio_32",
+    "label": "Cardio",
+    "raw_cpi": 2.00802,
+    "sel_area_pct": 49.2,
+    "pct_selective": 0.9714,
+    "n_compounds": 35,
+    "n_selective": 34,
+    "sel_cpi_norm": 0.043204
+  },
+  {
+    "plant": "cardio_33",
+    "label": "Cardio",
+    "raw_cpi": 34.9754091,
+    "sel_area_pct": 55.4865,
+    "pct_selective": 1.0,
+    "n_compounds": 12,
+    "n_selective": 12,
+    "sel_cpi_norm": 0.752528
+  },
+  {
+    "plant": "cardio_34",
+    "label": "Cardio",
+    "raw_cpi": 44.346552,
+    "sel_area_pct": 36.69,
+    "pct_selective": 1.0,
+    "n_compounds": 7,
+    "n_selective": 7,
+    "sel_cpi_norm": 0.954156
+  },
+  {
+    "plant": "noncardio_1",
+    "label": "Non-cardio",
+    "raw_cpi": 132.22574400000002,
+    "sel_area_pct": 52.55,
+    "pct_selective": 0.2727,
+    "n_compounds": 44,
+    "n_selective": 12,
+    "sel_cpi_norm": 2.844957
+  },
+  {
+    "plant": "noncardio_2",
+    "label": "Non-cardio",
+    "raw_cpi": 0.0,
+    "sel_area_pct": 3.645,
+    "pct_selective": 0.0312,
+    "n_compounds": 32,
+    "n_selective": 1,
+    "sel_cpi_norm": 0.0
+  },
+  {
+    "plant": "noncardio_3",
+    "label": "Non-cardio",
+    "raw_cpi": 1.0499999999999998,
+    "sel_area_pct": 0.8,
+    "pct_selective": 0.0625,
+    "n_compounds": 32,
+    "n_selective": 2,
+    "sel_cpi_norm": 0.022592
+  },
+  {
+    "plant": "noncardio_4",
+    "label": "Non-cardio",
+    "raw_cpi": 32.246178,
+    "sel_area_pct": 18.675,
+    "pct_selective": 0.0379,
+    "n_compounds": 132,
+    "n_selective": 5,
+    "sel_cpi_norm": 0.693806
+  },
+  {
+    "plant": "noncardio_5",
+    "label": "Non-cardio",
+    "raw_cpi": 3.9405540000000006,
+    "sel_area_pct": 12.425,
+    "pct_selective": 0.0678,
+    "n_compounds": 59,
+    "n_selective": 4,
+    "sel_cpi_norm": 0.084785
+  },
+  {
+    "plant": "noncardio_6",
+    "label": "Non-cardio",
+    "raw_cpi": 1.6110238,
+    "sel_area_pct": 2.03,
+    "pct_selective": 0.1125,
+    "n_compounds": 80,
+    "n_selective": 9,
+    "sel_cpi_norm": 0.034663
+  },
+  {
+    "plant": "noncardio_7",
+    "label": "Non-cardio",
+    "raw_cpi": 0.0,
+    "sel_area_pct": 13.055,
+    "pct_selective": 0.1,
+    "n_compounds": 10,
+    "n_selective": 1,
+    "sel_cpi_norm": 0.0
+  },
+  {
+    "plant": "noncardio_8",
+    "label": "Non-cardio",
+    "raw_cpi": 57.564114000000004,
+    "sel_area_pct": 35.88,
+    "pct_selective": 0.2414,
+    "n_compounds": 29,
+    "n_selective": 7,
+    "sel_cpi_norm": 1.238544
+  },
+  {
+    "plant": "noncardio_9",
+    "label": "Non-cardio",
+    "raw_cpi": 0.0,
+    "sel_area_pct": 0.36,
+    "pct_selective": 0.0256,
+    "n_compounds": 39,
+    "n_selective": 1,
+    "sel_cpi_norm": 0.0
+  },
+  {
+    "plant": "noncardio_10",
+    "label": "Non-cardio",
+    "raw_cpi": 0.0,
+    "sel_area_pct": 1.205,
+    "pct_selective": 0.05,
+    "n_compounds": 40,
+    "n_selective": 2,
+    "sel_cpi_norm": 0.0
+  },
+  {
+    "plant": "noncardio_11",
+    "label": "Non-cardio",
+    "raw_cpi": 0.747,
+    "sel_area_pct": 22.99,
+    "pct_selective": 0.0986,
+    "n_compounds": 71,
+    "n_selective": 7,
+    "sel_cpi_norm": 0.016072
+  },
+  {
+    "plant": "noncardio_12",
+    "label": "Non-cardio",
+    "raw_cpi": 4.4273778,
+    "sel_area_pct": 3.16,
+    "pct_selective": 0.0248,
+    "n_compounds": 161,
+    "n_selective": 4,
+    "sel_cpi_norm": 0.095259
+  },
+  {
+    "plant": "noncardio_13",
+    "label": "Non-cardio",
+    "raw_cpi": 0.027,
+    "sel_area_pct": 0.03,
+    "pct_selective": 0.0227,
+    "n_compounds": 44,
+    "n_selective": 1,
+    "sel_cpi_norm": 0.000581
+  },
+  {
+    "plant": "noncardio_14",
+    "label": "Non-cardio",
+    "raw_cpi": 0.82,
+    "sel_area_pct": 0.82,
+    "pct_selective": 0.0294,
+    "n_compounds": 34,
+    "n_selective": 1,
+    "sel_cpi_norm": 0.017643
+  },
+  {
+    "plant": "noncardio_15",
+    "label": "Non-cardio",
+    "raw_cpi": 2.463,
+    "sel_area_pct": 2.29,
+    "pct_selective": 0.1,
+    "n_compounds": 30,
+    "n_selective": 3,
+    "sel_cpi_norm": 0.052994
+  },
+  {
+    "plant": "noncardio_16",
+    "label": "Non-cardio",
+    "raw_cpi": 0.475,
+    "sel_area_pct": 4.175,
+    "pct_selective": 0.1,
+    "n_compounds": 30,
+    "n_selective": 3,
+    "sel_cpi_norm": 0.01022
+  },
+  {
+    "plant": "noncardio_17",
+    "label": "Non-cardio",
+    "raw_cpi": 93.055971,
+    "sel_area_pct": 36.12,
+    "pct_selective": 0.186,
+    "n_compounds": 43,
+    "n_selective": 8,
+    "sel_cpi_norm": 2.002184
+  },
+  {
+    "plant": "noncardio_18",
+    "label": "Non-cardio",
+    "raw_cpi": 9.758460000000001,
+    "sel_area_pct": 8.995,
+    "pct_selective": 0.1667,
+    "n_compounds": 18,
+    "n_selective": 3,
+    "sel_cpi_norm": 0.209962
+  },
+  {
+    "plant": "noncardio_19",
+    "label": "Non-cardio",
+    "raw_cpi": 0.0,
+    "sel_area_pct": 0.0,
+    "pct_selective": 0.0,
+    "n_compounds": 16,
+    "n_selective": 0,
+    "sel_cpi_norm": 0.0
+  },
+  {
+    "plant": "noncardio_20",
+    "label": "Non-cardio",
+    "raw_cpi": 18.992430000000006,
+    "sel_area_pct": 6.15,
+    "pct_selective": 0.05,
+    "n_compounds": 20,
+    "n_selective": 1,
+    "sel_cpi_norm": 0.408639
+  },
+  {
+    "plant": "noncardio_21",
+    "label": "Non-cardio",
+    "raw_cpi": 0.0,
+    "sel_area_pct": 0.0,
+    "pct_selective": 0.0,
+    "n_compounds": 8,
+    "n_selective": 0,
+    "sel_cpi_norm": 0.0
+  },
+  {
+    "plant": "noncardio_22",
+    "label": "Non-cardio",
+    "raw_cpi": 1.47,
+    "sel_area_pct": 0.98,
+    "pct_selective": 0.0909,
+    "n_compounds": 11,
+    "n_selective": 1,
+    "sel_cpi_norm": 0.031628
+  },
+  {
+    "plant": "noncardio_23",
+    "label": "Non-cardio",
+    "raw_cpi": 9.164614400000001,
+    "sel_area_pct": 11.185,
+    "pct_selective": 0.1282,
+    "n_compounds": 39,
+    "n_selective": 5,
+    "sel_cpi_norm": 0.197185
+  },
+  {
+    "plant": "noncardio_24",
+    "label": "Non-cardio",
+    "raw_cpi": 6.816,
+    "sel_area_pct": 2.84,
+    "pct_selective": 0.0476,
+    "n_compounds": 21,
+    "n_selective": 1,
+    "sel_cpi_norm": 0.146652
+  },
+  {
+    "plant": "noncardio_25",
+    "label": "Non-cardio",
+    "raw_cpi": 0.0,
+    "sel_area_pct": 1.54,
+    "pct_selective": 0.0213,
+    "n_compounds": 47,
+    "n_selective": 1,
+    "sel_cpi_norm": 0.0
+  },
+  {
+    "plant": "noncardio_26",
+    "label": "Non-cardio",
+    "raw_cpi": 0.65,
+    "sel_area_pct": 44.93,
+    "pct_selective": 0.1875,
+    "n_compounds": 16,
+    "n_selective": 3,
+    "sel_cpi_norm": 0.013985
+  },
+  {
+    "plant": "noncardio_27",
+    "label": "Non-cardio",
+    "raw_cpi": 0.0,
+    "sel_area_pct": 0.0,
+    "pct_selective": 0.0,
+    "n_compounds": 9,
+    "n_selective": 0,
+    "sel_cpi_norm": 0.0
+  },
+  {
+    "plant": "noncardio_28",
+    "label": "Non-cardio",
+    "raw_cpi": 0.0,
+    "sel_area_pct": 0.0,
+    "pct_selective": 0.0,
+    "n_compounds": 9,
+    "n_selective": 0,
+    "sel_cpi_norm": 0.0
+  },
+  {
+    "plant": "noncardio_29",
+    "label": "Non-cardio",
+    "raw_cpi": 0.198,
+    "sel_area_pct": 0.52,
+    "pct_selective": 0.1034,
+    "n_compounds": 29,
+    "n_selective": 3,
+    "sel_cpi_norm": 0.00426
+  },
+  {
+    "plant": "noncardio_30",
+    "label": "Non-cardio",
+    "raw_cpi": 0.0,
+    "sel_area_pct": 0.18,
+    "pct_selective": 0.0667,
+    "n_compounds": 15,
+    "n_selective": 1,
+    "sel_cpi_norm": 0.0
+  },
+  {
+    "plant": "noncardio_31",
+    "label": "Non-cardio",
+    "raw_cpi": 0.0,
+    "sel_area_pct": 0.565,
+    "pct_selective": 0.05,
+    "n_compounds": 20,
+    "n_selective": 1,
+    "sel_cpi_norm": 0.0
+  },
+  {
+    "plant": "noncardio_32",
+    "label": "Non-cardio",
+    "raw_cpi": 0.0,
+    "sel_area_pct": 0.0,
+    "pct_selective": 0.0,
+    "n_compounds": 17,
+    "n_selective": 0,
+    "sel_cpi_norm": 0.0
+  },
+  {
+    "plant": "noncardio_33",
+    "label": "Non-cardio",
+    "raw_cpi": 0.0,
+    "sel_area_pct": 0.0,
+    "pct_selective": 0.0,
+    "n_compounds": 12,
+    "n_selective": 0,
+    "sel_cpi_norm": 0.0
+  },
+  {
+    "plant": "noncardio_34",
+    "label": "Non-cardio",
+    "raw_cpi": 1.095,
+    "sel_area_pct": 0.73,
+    "pct_selective": 0.0833,
+    "n_compounds": 12,
+    "n_selective": 1,
+    "sel_cpi_norm": 0.02356
+  }
+]

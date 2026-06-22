@@ -1,0 +1,72 @@
+[
+  {
+    "compound_name": "Pentadecanoic acid",
+    "area_percent": 2.28,
+    "selectivity_score": -0.070588,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Tetradecanoic acid",
+    "area_percent": 0.99,
+    "selectivity_score": -0.589412,
+    "cardio_plant_count": 3,
+    "noncardio_plant_count": 5
+  },
+  {
+    "compound_name": "n-Hexadecanoic acid",
+    "area_percent": 26.11,
+    "selectivity_score": -1.530082,
+    "cardio_plant_count": 7,
+    "noncardio_plant_count": 8
+  },
+  {
+    "compound_name": "Thunbergol",
+    "area_percent": 0.66,
+    "selectivity_score": -0.019412,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Heptadecanoic acid",
+    "area_percent": 0.81,
+    "selectivity_score": -0.061841,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 3
+  },
+  {
+    "compound_name": "Heptadecanolide",
+    "area_percent": 0.95,
+    "selectivity_score": -0.027941,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "9,12-Octadecadienoic acid",
+    "area_percent": 34.19,
+    "selectivity_score": -0.952059,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "n-Nonadecanol-1",
+    "area_percent": 1.36,
+    "selectivity_score": -0.04,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Octadecanoic acid",
+    "area_percent": 1.11,
+    "selectivity_score": -0.445294,
+    "cardio_plant_count": 2,
+    "noncardio_plant_count": 6
+  },
+  {
+    "compound_name": "Linoelaidic acid",
+    "area_percent": 2.57,
+    "selectivity_score": -0.075588,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  }
+]

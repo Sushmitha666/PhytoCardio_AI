@@ -1,0 +1,79 @@
+[
+  {
+    "compound_name": "Methyl undecanoate",
+    "area_percent": 0.57,
+    "selectivity_score": -0.016765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Undecanoic acid",
+    "area_percent": 0.98,
+    "selectivity_score": -0.026429,
+    "cardio_plant_count": 1,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "methyl tetradeca-8,10,12 trienoate",
+    "area_percent": 2.08,
+    "selectivity_score": -0.061176,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Methyl -14- methyl pentadecanoate",
+    "area_percent": 17.67,
+    "selectivity_score": -0.519706,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "n-Hexadecanoic acid or Palmitic acid",
+    "area_percent": 7.46,
+    "selectivity_score": -0.219412,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Ethyl hexadecanoate or Ethyl palmitate",
+    "area_percent": 0.86,
+    "selectivity_score": -0.025294,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Methyl linolelaidate or Methyl trans,trans-9,12 octadecadienoate",
+    "area_percent": 9.21,
+    "selectivity_score": -0.270882,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Methyl (11E)-11 octadecenoate",
+    "area_percent": 30.15,
+    "selectivity_score": -0.886765,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Methyl hexadecenoate",
+    "area_percent": 7.64,
+    "selectivity_score": -0.224706,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "cis-.Octadecenoic acid or cis-Oleic Acid",
+    "area_percent": 19.16,
+    "selectivity_score": -0.563529,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  },
+  {
+    "compound_name": "Octadecanoic acid or Stearic acid",
+    "area_percent": 4.23,
+    "selectivity_score": -0.124412,
+    "cardio_plant_count": 0,
+    "noncardio_plant_count": 1
+  }
+]
